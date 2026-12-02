@@ -1,0 +1,2123 @@
+{
+  "site": "ukcounciltax",
+  "kind": "index",
+  "start": "https://ukcounciltax.co.uk/council-index.json",
+  "keep": ".",
+  "accessedDate": "2026-12-02",
+  "reads": [
+    {
+      "url": "https://ukcounciltax.co.uk/council-index.json",
+      "finalUrl": "https://ukcounciltax.co.uk/council-index.json",
+      "status": 200,
+      "accessed": "2026-12-02T22:22:40.927Z",
+      "bytes": 92970,
+      "sha256": "c36e243073f44643a195a6809a70b1d98ecc700192c9d6b588bf30996e225ea6"
+    }
+  ],
+  "allUrlCount": 350,
+  "urlCount": 350,
+  "entries": [
+    {
+      "gss": "E07000223",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/adur/"
+    },
+    {
+      "gss": "E07000032",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/amber-valley/"
+    },
+    {
+      "gss": "E07000224",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/arun/"
+    },
+    {
+      "gss": "E07000170",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/ashfield/"
+    },
+    {
+      "gss": "E07000105",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/ashford/"
+    },
+    {
+      "gss": "E07000200",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/babergh/"
+    },
+    {
+      "gss": "E09000002",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/barking-and-dagenham/"
+    },
+    {
+      "gss": "E09000003",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/barnet/"
+    },
+    {
+      "gss": "E08000038",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/barnsley/"
+    },
+    {
+      "gss": "E07000066",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/basildon/"
+    },
+    {
+      "gss": "E07000084",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/basingstoke-and-deane/"
+    },
+    {
+      "gss": "E07000171",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/bassetlaw/"
+    },
+    {
+      "gss": "E06000022",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/bath-and-north-east-somerset/"
+    },
+    {
+      "gss": "E06000055",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/bedford/"
+    },
+    {
+      "gss": "E09000004",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/bexley/"
+    },
+    {
+      "gss": "E08000025",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/birmingham/"
+    },
+    {
+      "gss": "E07000129",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/blaby/"
+    },
+    {
+      "gss": "E06000008",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/blackburn-with-darwen/"
+    },
+    {
+      "gss": "E06000009",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/blackpool/"
+    },
+    {
+      "gss": "E07000033",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/bolsover/"
+    },
+    {
+      "gss": "E08000001",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/bolton/"
+    },
+    {
+      "gss": "E07000136",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/boston/"
+    },
+    {
+      "gss": "E06000058",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/bournemouth-christchurch-and-poole/"
+    },
+    {
+      "gss": "E06000036",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/bracknell-forest/"
+    },
+    {
+      "gss": "E08000032",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/bradford/"
+    },
+    {
+      "gss": "E07000067",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/braintree/"
+    },
+    {
+      "gss": "E07000143",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/breckland/"
+    },
+    {
+      "gss": "E09000005",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/brent/"
+    },
+    {
+      "gss": "E07000068",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/brentwood/"
+    },
+    {
+      "gss": "E06000043",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/brighton-and-hove/"
+    },
+    {
+      "gss": "E06000023",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/bristol-city-of/"
+    },
+    {
+      "gss": "E07000144",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/broadland/"
+    },
+    {
+      "gss": "E09000006",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/bromley/"
+    },
+    {
+      "gss": "E07000234",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/bromsgrove/"
+    },
+    {
+      "gss": "E07000095",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/broxbourne/"
+    },
+    {
+      "gss": "E07000172",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/broxtowe/"
+    },
+    {
+      "gss": "E06000060",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/buckinghamshire/"
+    },
+    {
+      "gss": "E07000117",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/burnley/"
+    },
+    {
+      "gss": "E08000002",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/bury/"
+    },
+    {
+      "gss": "E08000033",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/calderdale/"
+    },
+    {
+      "gss": "E07000008",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/cambridge/"
+    },
+    {
+      "gss": "E09000007",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/camden/"
+    },
+    {
+      "gss": "E07000192",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/cannock-chase/"
+    },
+    {
+      "gss": "E07000106",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/canterbury/"
+    },
+    {
+      "gss": "E07000069",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/castle-point/"
+    },
+    {
+      "gss": "E06000056",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/central-bedfordshire/"
+    },
+    {
+      "gss": "E07000130",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/charnwood/"
+    },
+    {
+      "gss": "E07000070",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/chelmsford/"
+    },
+    {
+      "gss": "E07000078",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/cheltenham/"
+    },
+    {
+      "gss": "E07000177",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/cherwell/"
+    },
+    {
+      "gss": "E06000049",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/cheshire-east/"
+    },
+    {
+      "gss": "E06000050",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/cheshire-west-and-chester/"
+    },
+    {
+      "gss": "E07000034",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/chesterfield/"
+    },
+    {
+      "gss": "E07000225",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/chichester/"
+    },
+    {
+      "gss": "E07000118",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/chorley/"
+    },
+    {
+      "gss": "E09000001",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/city-of-london/"
+    },
+    {
+      "gss": "E07000071",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/colchester/"
+    },
+    {
+      "gss": "E06000052",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/cornwall/"
+    },
+    {
+      "gss": "E07000079",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/cotswold/"
+    },
+    {
+      "gss": "E06000047",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/county-durham/"
+    },
+    {
+      "gss": "E08000026",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/coventry/"
+    },
+    {
+      "gss": "E07000226",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/crawley/"
+    },
+    {
+      "gss": "E09000008",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/croydon/"
+    },
+    {
+      "gss": "E06000063",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/cumberland/"
+    },
+    {
+      "gss": "E07000096",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/dacorum/"
+    },
+    {
+      "gss": "E06000005",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/darlington/"
+    },
+    {
+      "gss": "E07000107",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/dartford/"
+    },
+    {
+      "gss": "E06000015",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/derby/"
+    },
+    {
+      "gss": "E07000035",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/derbyshire-dales/"
+    },
+    {
+      "gss": "E08000017",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/doncaster/"
+    },
+    {
+      "gss": "E06000059",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/dorset/"
+    },
+    {
+      "gss": "E07000108",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/dover/"
+    },
+    {
+      "gss": "E08000027",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/dudley/"
+    },
+    {
+      "gss": "E09000009",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/ealing/"
+    },
+    {
+      "gss": "E07000009",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/east-cambridgeshire/"
+    },
+    {
+      "gss": "E07000040",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/east-devon/"
+    },
+    {
+      "gss": "E07000085",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/east-hampshire/"
+    },
+    {
+      "gss": "E07000242",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/east-hertfordshire/"
+    },
+    {
+      "gss": "E07000137",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/east-lindsey/"
+    },
+    {
+      "gss": "E06000011",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/east-riding-of-yorkshire/"
+    },
+    {
+      "gss": "E07000193",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/east-staffordshire/"
+    },
+    {
+      "gss": "E07000244",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/east-suffolk/"
+    },
+    {
+      "gss": "E07000061",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/eastbourne/"
+    },
+    {
+      "gss": "E07000086",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/eastleigh/"
+    },
+    {
+      "gss": "E07000207",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/elmbridge/"
+    },
+    {
+      "gss": "E09000010",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/enfield/"
+    },
+    {
+      "gss": "E07000072",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/epping-forest/"
+    },
+    {
+      "gss": "E07000208",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/epsom-and-ewell/"
+    },
+    {
+      "gss": "E07000036",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/erewash/"
+    },
+    {
+      "gss": "E07000041",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/exeter/"
+    },
+    {
+      "gss": "E07000087",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/fareham/"
+    },
+    {
+      "gss": "E07000010",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/fenland/"
+    },
+    {
+      "gss": "E07000080",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/forest-of-dean/"
+    },
+    {
+      "gss": "E07000119",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/fylde/"
+    },
+    {
+      "gss": "E08000037",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/gateshead/"
+    },
+    {
+      "gss": "E07000173",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/gedling/"
+    },
+    {
+      "gss": "E07000081",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/gloucester/"
+    },
+    {
+      "gss": "E07000088",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/gosport/"
+    },
+    {
+      "gss": "E07000109",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/gravesham/"
+    },
+    {
+      "gss": "E07000145",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/great-yarmouth/"
+    },
+    {
+      "gss": "E09000011",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/greenwich/"
+    },
+    {
+      "gss": "E07000209",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/guildford/"
+    },
+    {
+      "gss": "E09000012",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/hackney/"
+    },
+    {
+      "gss": "E06000006",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/halton/"
+    },
+    {
+      "gss": "E09000013",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/hammersmith-and-fulham/"
+    },
+    {
+      "gss": "E07000131",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/harborough/"
+    },
+    {
+      "gss": "E09000014",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/haringey/"
+    },
+    {
+      "gss": "E07000073",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/harlow/"
+    },
+    {
+      "gss": "E09000015",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/harrow/"
+    },
+    {
+      "gss": "E07000089",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/hart/"
+    },
+    {
+      "gss": "E06000001",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/hartlepool/"
+    },
+    {
+      "gss": "E07000062",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/hastings/"
+    },
+    {
+      "gss": "E07000090",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/havant/"
+    },
+    {
+      "gss": "E09000016",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/havering/"
+    },
+    {
+      "gss": "E06000019",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/herefordshire-county-of/"
+    },
+    {
+      "gss": "E07000098",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/hertsmere/"
+    },
+    {
+      "gss": "E07000037",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/high-peak/"
+    },
+    {
+      "gss": "E09000017",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/hillingdon/"
+    },
+    {
+      "gss": "E07000132",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/hinckley-and-bosworth/"
+    },
+    {
+      "gss": "E07000227",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/horsham/"
+    },
+    {
+      "gss": "E09000018",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/hounslow/"
+    },
+    {
+      "gss": "E07000011",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/huntingdonshire/"
+    },
+    {
+      "gss": "E07000120",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/hyndburn/"
+    },
+    {
+      "gss": "E07000202",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/ipswich/"
+    },
+    {
+      "gss": "E06000046",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/isle-of-wight/"
+    },
+    {
+      "gss": "E06000053",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/isles-of-scilly/"
+    },
+    {
+      "gss": "E09000019",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/islington/"
+    },
+    {
+      "gss": "E09000020",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/kensington-and-chelsea/"
+    },
+    {
+      "gss": "E07000146",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/king-s-lynn-and-west-norfolk/"
+    },
+    {
+      "gss": "E06000010",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/kingston-upon-hull-city-of/"
+    },
+    {
+      "gss": "E09000021",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/kingston-upon-thames/"
+    },
+    {
+      "gss": "E08000034",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/kirklees/"
+    },
+    {
+      "gss": "E08000011",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/knowsley/"
+    },
+    {
+      "gss": "E09000022",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/lambeth/"
+    },
+    {
+      "gss": "E07000121",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/lancaster/"
+    },
+    {
+      "gss": "E08000035",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/leeds/"
+    },
+    {
+      "gss": "E06000016",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/leicester/"
+    },
+    {
+      "gss": "E07000063",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/lewes/"
+    },
+    {
+      "gss": "E09000023",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/lewisham/"
+    },
+    {
+      "gss": "E07000194",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/lichfield/"
+    },
+    {
+      "gss": "E07000138",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/lincoln/"
+    },
+    {
+      "gss": "E08000012",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/liverpool/"
+    },
+    {
+      "gss": "E06000032",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/luton/"
+    },
+    {
+      "gss": "E07000110",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/maidstone/"
+    },
+    {
+      "gss": "E07000074",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/maldon/"
+    },
+    {
+      "gss": "E07000235",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/malvern-hills/"
+    },
+    {
+      "gss": "E08000003",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/manchester/"
+    },
+    {
+      "gss": "E07000174",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/mansfield/"
+    },
+    {
+      "gss": "E06000035",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/medway/"
+    },
+    {
+      "gss": "E07000133",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/melton/"
+    },
+    {
+      "gss": "E09000024",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/merton/"
+    },
+    {
+      "gss": "E07000042",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/mid-devon/"
+    },
+    {
+      "gss": "E07000203",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/mid-suffolk/"
+    },
+    {
+      "gss": "E07000228",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/mid-sussex/"
+    },
+    {
+      "gss": "E06000002",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/middlesbrough/"
+    },
+    {
+      "gss": "E06000042",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/milton-keynes/"
+    },
+    {
+      "gss": "E07000210",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/mole-valley/"
+    },
+    {
+      "gss": "E07000091",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/new-forest/"
+    },
+    {
+      "gss": "E07000175",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/newark-and-sherwood/"
+    },
+    {
+      "gss": "E07000195",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/newcastle-under-lyme/"
+    },
+    {
+      "gss": "E08000021",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/newcastle-upon-tyne/"
+    },
+    {
+      "gss": "E09000025",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/newham/"
+    },
+    {
+      "gss": "E07000043",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/north-devon/"
+    },
+    {
+      "gss": "E07000038",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/north-east-derbyshire/"
+    },
+    {
+      "gss": "E06000012",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/north-east-lincolnshire/"
+    },
+    {
+      "gss": "E07000099",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/north-hertfordshire/"
+    },
+    {
+      "gss": "E07000139",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/north-kesteven/"
+    },
+    {
+      "gss": "E06000013",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/north-lincolnshire/"
+    },
+    {
+      "gss": "E07000147",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/north-norfolk/"
+    },
+    {
+      "gss": "E06000061",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/north-northamptonshire/"
+    },
+    {
+      "gss": "E06000024",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/north-somerset/"
+    },
+    {
+      "gss": "E08000022",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/north-tyneside/"
+    },
+    {
+      "gss": "E07000218",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/north-warwickshire/"
+    },
+    {
+      "gss": "E07000134",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/north-west-leicestershire/"
+    },
+    {
+      "gss": "E06000065",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/north-yorkshire/"
+    },
+    {
+      "gss": "E06000057",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/northumberland/"
+    },
+    {
+      "gss": "E07000148",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/norwich/"
+    },
+    {
+      "gss": "E06000018",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/nottingham/"
+    },
+    {
+      "gss": "E07000219",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/nuneaton-and-bedworth/"
+    },
+    {
+      "gss": "E07000135",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/oadby-and-wigston/"
+    },
+    {
+      "gss": "E08000004",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/oldham/"
+    },
+    {
+      "gss": "E07000178",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/oxford/"
+    },
+    {
+      "gss": "E07000122",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/pendle/"
+    },
+    {
+      "gss": "E06000031",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/peterborough/"
+    },
+    {
+      "gss": "E06000026",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/plymouth/"
+    },
+    {
+      "gss": "E06000044",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/portsmouth/"
+    },
+    {
+      "gss": "E07000123",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/preston/"
+    },
+    {
+      "gss": "E06000038",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/reading/"
+    },
+    {
+      "gss": "E09000026",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/redbridge/"
+    },
+    {
+      "gss": "E06000003",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/redcar-and-cleveland/"
+    },
+    {
+      "gss": "E07000236",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/redditch/"
+    },
+    {
+      "gss": "E07000211",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/reigate-and-banstead/"
+    },
+    {
+      "gss": "E07000124",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/ribble-valley/"
+    },
+    {
+      "gss": "E09000027",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/richmond-upon-thames/"
+    },
+    {
+      "gss": "E08000005",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/rochdale/"
+    },
+    {
+      "gss": "E07000075",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/rochford/"
+    },
+    {
+      "gss": "E07000125",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/rossendale/"
+    },
+    {
+      "gss": "E07000064",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/rother/"
+    },
+    {
+      "gss": "E08000018",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/rotherham/"
+    },
+    {
+      "gss": "E07000220",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/rugby/"
+    },
+    {
+      "gss": "E07000212",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/runnymede/"
+    },
+    {
+      "gss": "E07000176",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/rushcliffe/"
+    },
+    {
+      "gss": "E07000092",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/rushmoor/"
+    },
+    {
+      "gss": "E06000017",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/rutland/"
+    },
+    {
+      "gss": "E08000006",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/salford/"
+    },
+    {
+      "gss": "E08000028",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/sandwell/"
+    },
+    {
+      "gss": "E08000014",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/sefton/"
+    },
+    {
+      "gss": "E07000111",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/sevenoaks/"
+    },
+    {
+      "gss": "E08000039",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/sheffield/"
+    },
+    {
+      "gss": "E07000112",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/shepway/"
+    },
+    {
+      "gss": "E06000051",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/shropshire/"
+    },
+    {
+      "gss": "E06000039",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/slough/"
+    },
+    {
+      "gss": "E08000029",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/solihull/"
+    },
+    {
+      "gss": "E06000066",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/somerset/"
+    },
+    {
+      "gss": "E07000012",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/south-cambridgeshire/"
+    },
+    {
+      "gss": "E07000039",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/south-derbyshire/"
+    },
+    {
+      "gss": "E06000025",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/south-gloucestershire/"
+    },
+    {
+      "gss": "E07000044",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/south-hams/"
+    },
+    {
+      "gss": "E07000140",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/south-holland/"
+    },
+    {
+      "gss": "E07000141",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/south-kesteven/"
+    },
+    {
+      "gss": "E07000149",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/south-norfolk/"
+    },
+    {
+      "gss": "E07000179",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/south-oxfordshire/"
+    },
+    {
+      "gss": "E07000126",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/south-ribble/"
+    },
+    {
+      "gss": "E07000196",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/south-staffordshire/"
+    },
+    {
+      "gss": "E08000023",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/south-tyneside/"
+    },
+    {
+      "gss": "E06000045",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/southampton/"
+    },
+    {
+      "gss": "E06000033",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/southend-on-sea/"
+    },
+    {
+      "gss": "E09000028",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/southwark/"
+    },
+    {
+      "gss": "E07000213",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/spelthorne/"
+    },
+    {
+      "gss": "E07000240",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/st-albans/"
+    },
+    {
+      "gss": "E08000013",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/st-helens/"
+    },
+    {
+      "gss": "E07000197",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/stafford/"
+    },
+    {
+      "gss": "E07000198",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/staffordshire-moorlands/"
+    },
+    {
+      "gss": "E07000243",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/stevenage/"
+    },
+    {
+      "gss": "E08000007",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/stockport/"
+    },
+    {
+      "gss": "E06000004",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/stockton-on-tees/"
+    },
+    {
+      "gss": "E06000021",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/stoke-on-trent/"
+    },
+    {
+      "gss": "E07000221",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/stratford-on-avon/"
+    },
+    {
+      "gss": "E07000082",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/stroud/"
+    },
+    {
+      "gss": "E08000024",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/sunderland/"
+    },
+    {
+      "gss": "E07000214",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/surrey-heath/"
+    },
+    {
+      "gss": "E09000029",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/sutton/"
+    },
+    {
+      "gss": "E07000113",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/swale/"
+    },
+    {
+      "gss": "E06000030",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/swindon/"
+    },
+    {
+      "gss": "E08000008",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/tameside/"
+    },
+    {
+      "gss": "E07000199",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/tamworth/"
+    },
+    {
+      "gss": "E07000215",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/tandridge/"
+    },
+    {
+      "gss": "E07000045",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/teignbridge/"
+    },
+    {
+      "gss": "E06000020",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/telford-and-wrekin/"
+    },
+    {
+      "gss": "E07000076",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/tendring/"
+    },
+    {
+      "gss": "E07000093",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/test-valley/"
+    },
+    {
+      "gss": "E07000083",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/tewkesbury/"
+    },
+    {
+      "gss": "E07000114",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/thanet/"
+    },
+    {
+      "gss": "E07000102",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/three-rivers/"
+    },
+    {
+      "gss": "E06000034",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/thurrock/"
+    },
+    {
+      "gss": "E07000115",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/tonbridge-and-malling/"
+    },
+    {
+      "gss": "E06000027",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/torbay/"
+    },
+    {
+      "gss": "E07000046",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/torridge/"
+    },
+    {
+      "gss": "E09000030",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/tower-hamlets/"
+    },
+    {
+      "gss": "E08000009",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/trafford/"
+    },
+    {
+      "gss": "E07000116",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/tunbridge-wells/"
+    },
+    {
+      "gss": "E07000077",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/uttlesford/"
+    },
+    {
+      "gss": "E07000180",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/vale-of-white-horse/"
+    },
+    {
+      "gss": "E08000036",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/wakefield/"
+    },
+    {
+      "gss": "E08000030",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/walsall/"
+    },
+    {
+      "gss": "E09000031",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/waltham-forest/"
+    },
+    {
+      "gss": "E09000032",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/wandsworth/"
+    },
+    {
+      "gss": "E06000007",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/warrington/"
+    },
+    {
+      "gss": "E07000222",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/warwick/"
+    },
+    {
+      "gss": "E07000103",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/watford/"
+    },
+    {
+      "gss": "E07000216",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/waverley/"
+    },
+    {
+      "gss": "E07000065",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/wealden/"
+    },
+    {
+      "gss": "E07000241",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/welwyn-hatfield/"
+    },
+    {
+      "gss": "E06000037",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/west-berkshire/"
+    },
+    {
+      "gss": "E07000047",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/west-devon/"
+    },
+    {
+      "gss": "E07000127",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/west-lancashire/"
+    },
+    {
+      "gss": "E07000142",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/west-lindsey/"
+    },
+    {
+      "gss": "E06000062",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/west-northamptonshire/"
+    },
+    {
+      "gss": "E07000181",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/west-oxfordshire/"
+    },
+    {
+      "gss": "E07000245",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/west-suffolk/"
+    },
+    {
+      "gss": "E09000033",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/westminster/"
+    },
+    {
+      "gss": "E06000064",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/westmorland-and-furness/"
+    },
+    {
+      "gss": "E08000010",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/wigan/"
+    },
+    {
+      "gss": "E06000054",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/wiltshire/"
+    },
+    {
+      "gss": "E07000094",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/winchester/"
+    },
+    {
+      "gss": "E06000040",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/windsor-and-maidenhead/"
+    },
+    {
+      "gss": "E08000015",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/wirral/"
+    },
+    {
+      "gss": "E07000217",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/woking/"
+    },
+    {
+      "gss": "E06000041",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/wokingham/"
+    },
+    {
+      "gss": "E08000031",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/wolverhampton/"
+    },
+    {
+      "gss": "E07000237",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/worcester/"
+    },
+    {
+      "gss": "E07000229",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/worthing/"
+    },
+    {
+      "gss": "E07000238",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/wychavon/"
+    },
+    {
+      "gss": "E07000239",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/wyre-forest/"
+    },
+    {
+      "gss": "E07000128",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/wyre/"
+    },
+    {
+      "gss": "E06000014",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/councils/york/"
+    },
+    {
+      "gss": "S12000033",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/aberdeen-city/"
+    },
+    {
+      "gss": "S12000034",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/aberdeenshire/"
+    },
+    {
+      "gss": "S12000041",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/angus/"
+    },
+    {
+      "gss": "S12000035",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/argyll-and-bute/"
+    },
+    {
+      "gss": "S12000036",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/city-of-edinburgh/"
+    },
+    {
+      "gss": "S12000005",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/clackmannanshire/"
+    },
+    {
+      "gss": "S12000006",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/dumfries-and-galloway/"
+    },
+    {
+      "gss": "S12000042",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/dundee-city/"
+    },
+    {
+      "gss": "S12000008",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/east-ayrshire/"
+    },
+    {
+      "gss": "S12000045",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/east-dunbartonshire/"
+    },
+    {
+      "gss": "S12000010",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/east-lothian/"
+    },
+    {
+      "gss": "S12000011",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/east-renfrewshire/"
+    },
+    {
+      "gss": "S12000014",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/falkirk/"
+    },
+    {
+      "gss": "S12000047",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/fife/"
+    },
+    {
+      "gss": "S12000049",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/glasgow-city/"
+    },
+    {
+      "gss": "S12000017",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/highland/"
+    },
+    {
+      "gss": "S12000018",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/inverclyde/"
+    },
+    {
+      "gss": "S12000019",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/midlothian/"
+    },
+    {
+      "gss": "S12000020",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/moray/"
+    },
+    {
+      "gss": "S12000013",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/na-h-eileanan-siar/"
+    },
+    {
+      "gss": "S12000021",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/north-ayrshire/"
+    },
+    {
+      "gss": "S12000050",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/north-lanarkshire/"
+    },
+    {
+      "gss": "S12000023",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/orkney-islands/"
+    },
+    {
+      "gss": "S12000048",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/perth-and-kinross/"
+    },
+    {
+      "gss": "S12000038",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/renfrewshire/"
+    },
+    {
+      "gss": "S12000026",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/scottish-borders/"
+    },
+    {
+      "gss": "S12000027",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/shetland-islands/"
+    },
+    {
+      "gss": "S12000028",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/south-ayrshire/"
+    },
+    {
+      "gss": "S12000029",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/south-lanarkshire/"
+    },
+    {
+      "gss": "S12000030",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/stirling/"
+    },
+    {
+      "gss": "S12000039",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/west-dunbartonshire/"
+    },
+    {
+      "gss": "S12000040",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/scotland/west-lothian/"
+    },
+    {
+      "gss": "W06000019",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/blaenau-gwent/"
+    },
+    {
+      "gss": "W06000013",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/bridgend/"
+    },
+    {
+      "gss": "W06000018",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/caerphilly/"
+    },
+    {
+      "gss": "W06000015",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/cardiff/"
+    },
+    {
+      "gss": "W06000010",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/carmarthenshire/"
+    },
+    {
+      "gss": "W06000008",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/ceredigion/"
+    },
+    {
+      "gss": "W06000003",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/conwy/"
+    },
+    {
+      "gss": "W06000004",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/denbighshire/"
+    },
+    {
+      "gss": "W06000005",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/flintshire/"
+    },
+    {
+      "gss": "W06000002",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/gwynedd/"
+    },
+    {
+      "gss": "W06000001",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/isle-of-anglesey/"
+    },
+    {
+      "gss": "W06000024",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/merthyr-tydfil/"
+    },
+    {
+      "gss": "W06000021",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/monmouthshire/"
+    },
+    {
+      "gss": "W06000012",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/neath-port-talbot/"
+    },
+    {
+      "gss": "W06000022",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/newport/"
+    },
+    {
+      "gss": "W06000009",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/pembrokeshire/"
+    },
+    {
+      "gss": "W06000023",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/powys/"
+    },
+    {
+      "gss": "W06000016",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/rhondda-cynon-taf/"
+    },
+    {
+      "gss": "W06000011",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/swansea/"
+    },
+    {
+      "gss": "W06000020",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/torfaen/"
+    },
+    {
+      "gss": "W06000014",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/vale-of-glamorgan/"
+    },
+    {
+      "gss": "W06000006",
+      "slug": null,
+      "url": "https://ukcounciltax.co.uk/wales/wrexham/"
+    }
+  ],
+  "urls": [
+    "https://ukcounciltax.co.uk/councils/adur/",
+    "https://ukcounciltax.co.uk/councils/amber-valley/",
+    "https://ukcounciltax.co.uk/councils/arun/",
+    "https://ukcounciltax.co.uk/councils/ashfield/",
+    "https://ukcounciltax.co.uk/councils/ashford/",
+    "https://ukcounciltax.co.uk/councils/babergh/",
+    "https://ukcounciltax.co.uk/councils/barking-and-dagenham/",
+    "https://ukcounciltax.co.uk/councils/barnet/",
+    "https://ukcounciltax.co.uk/councils/barnsley/",
+    "https://ukcounciltax.co.uk/councils/basildon/",
+    "https://ukcounciltax.co.uk/councils/basingstoke-and-deane/",
+    "https://ukcounciltax.co.uk/councils/bassetlaw/",
+    "https://ukcounciltax.co.uk/councils/bath-and-north-east-somerset/",
+    "https://ukcounciltax.co.uk/councils/bedford/",
+    "https://ukcounciltax.co.uk/councils/bexley/",
+    "https://ukcounciltax.co.uk/councils/birmingham/",
+    "https://ukcounciltax.co.uk/councils/blaby/",
+    "https://ukcounciltax.co.uk/councils/blackburn-with-darwen/",
+    "https://ukcounciltax.co.uk/councils/blackpool/",
+    "https://ukcounciltax.co.uk/councils/bolsover/",
+    "https://ukcounciltax.co.uk/councils/bolton/",
+    "https://ukcounciltax.co.uk/councils/boston/",
+    "https://ukcounciltax.co.uk/councils/bournemouth-christchurch-and-poole/",
+    "https://ukcounciltax.co.uk/councils/bracknell-forest/",
+    "https://ukcounciltax.co.uk/councils/bradford/",
+    "https://ukcounciltax.co.uk/councils/braintree/",
+    "https://ukcounciltax.co.uk/councils/breckland/",
+    "https://ukcounciltax.co.uk/councils/brent/",
+    "https://ukcounciltax.co.uk/councils/brentwood/",
+    "https://ukcounciltax.co.uk/councils/brighton-and-hove/",
+    "https://ukcounciltax.co.uk/councils/bristol-city-of/",
+    "https://ukcounciltax.co.uk/councils/broadland/",
+    "https://ukcounciltax.co.uk/councils/bromley/",
+    "https://ukcounciltax.co.uk/councils/bromsgrove/",
+    "https://ukcounciltax.co.uk/councils/broxbourne/",
+    "https://ukcounciltax.co.uk/councils/broxtowe/",
+    "https://ukcounciltax.co.uk/councils/buckinghamshire/",
+    "https://ukcounciltax.co.uk/councils/burnley/",
+    "https://ukcounciltax.co.uk/councils/bury/",
+    "https://ukcounciltax.co.uk/councils/calderdale/",
+    "https://ukcounciltax.co.uk/councils/cambridge/",
+    "https://ukcounciltax.co.uk/councils/camden/",
+    "https://ukcounciltax.co.uk/councils/cannock-chase/",
+    "https://ukcounciltax.co.uk/councils/canterbury/",
+    "https://ukcounciltax.co.uk/councils/castle-point/",
+    "https://ukcounciltax.co.uk/councils/central-bedfordshire/",
+    "https://ukcounciltax.co.uk/councils/charnwood/",
+    "https://ukcounciltax.co.uk/councils/chelmsford/",
+    "https://ukcounciltax.co.uk/councils/cheltenham/",
+    "https://ukcounciltax.co.uk/councils/cherwell/",
+    "https://ukcounciltax.co.uk/councils/cheshire-east/",
+    "https://ukcounciltax.co.uk/councils/cheshire-west-and-chester/",
+    "https://ukcounciltax.co.uk/councils/chesterfield/",
+    "https://ukcounciltax.co.uk/councils/chichester/",
+    "https://ukcounciltax.co.uk/councils/chorley/",
+    "https://ukcounciltax.co.uk/councils/city-of-london/",
+    "https://ukcounciltax.co.uk/councils/colchester/",
+    "https://ukcounciltax.co.uk/councils/cornwall/",
+    "https://ukcounciltax.co.uk/councils/cotswold/",
+    "https://ukcounciltax.co.uk/councils/county-durham/",
+    "https://ukcounciltax.co.uk/councils/coventry/",
+    "https://ukcounciltax.co.uk/councils/crawley/",
+    "https://ukcounciltax.co.uk/councils/croydon/",
+    "https://ukcounciltax.co.uk/councils/cumberland/",
+    "https://ukcounciltax.co.uk/councils/dacorum/",
+    "https://ukcounciltax.co.uk/councils/darlington/",
+    "https://ukcounciltax.co.uk/councils/dartford/",
+    "https://ukcounciltax.co.uk/councils/derby/",
+    "https://ukcounciltax.co.uk/councils/derbyshire-dales/",
+    "https://ukcounciltax.co.uk/councils/doncaster/",
+    "https://ukcounciltax.co.uk/councils/dorset/",
+    "https://ukcounciltax.co.uk/councils/dover/",
+    "https://ukcounciltax.co.uk/councils/dudley/",
+    "https://ukcounciltax.co.uk/councils/ealing/",
+    "https://ukcounciltax.co.uk/councils/east-cambridgeshire/",
+    "https://ukcounciltax.co.uk/councils/east-devon/",
+    "https://ukcounciltax.co.uk/councils/east-hampshire/",
+    "https://ukcounciltax.co.uk/councils/east-hertfordshire/",
+    "https://ukcounciltax.co.uk/councils/east-lindsey/",
+    "https://ukcounciltax.co.uk/councils/east-riding-of-yorkshire/",
+    "https://ukcounciltax.co.uk/councils/east-staffordshire/",
+    "https://ukcounciltax.co.uk/councils/east-suffolk/",
+    "https://ukcounciltax.co.uk/councils/eastbourne/",
+    "https://ukcounciltax.co.uk/councils/eastleigh/",
+    "https://ukcounciltax.co.uk/councils/elmbridge/",
+    "https://ukcounciltax.co.uk/councils/enfield/",
+    "https://ukcounciltax.co.uk/councils/epping-forest/",
+    "https://ukcounciltax.co.uk/councils/epsom-and-ewell/",
+    "https://ukcounciltax.co.uk/councils/erewash/",
+    "https://ukcounciltax.co.uk/councils/exeter/",
+    "https://ukcounciltax.co.uk/councils/fareham/",
+    "https://ukcounciltax.co.uk/councils/fenland/",
+    "https://ukcounciltax.co.uk/councils/forest-of-dean/",
+    "https://ukcounciltax.co.uk/councils/fylde/",
+    "https://ukcounciltax.co.uk/councils/gateshead/",
+    "https://ukcounciltax.co.uk/councils/gedling/",
+    "https://ukcounciltax.co.uk/councils/gloucester/",
+    "https://ukcounciltax.co.uk/councils/gosport/",
+    "https://ukcounciltax.co.uk/councils/gravesham/",
+    "https://ukcounciltax.co.uk/councils/great-yarmouth/",
+    "https://ukcounciltax.co.uk/councils/greenwich/",
+    "https://ukcounciltax.co.uk/councils/guildford/",
+    "https://ukcounciltax.co.uk/councils/hackney/",
+    "https://ukcounciltax.co.uk/councils/halton/",
+    "https://ukcounciltax.co.uk/councils/hammersmith-and-fulham/",
+    "https://ukcounciltax.co.uk/councils/harborough/",
+    "https://ukcounciltax.co.uk/councils/haringey/",
+    "https://ukcounciltax.co.uk/councils/harlow/",
+    "https://ukcounciltax.co.uk/councils/harrow/",
+    "https://ukcounciltax.co.uk/councils/hart/",
+    "https://ukcounciltax.co.uk/councils/hartlepool/",
+    "https://ukcounciltax.co.uk/councils/hastings/",
+    "https://ukcounciltax.co.uk/councils/havant/",
+    "https://ukcounciltax.co.uk/councils/havering/",
+    "https://ukcounciltax.co.uk/councils/herefordshire-county-of/",
+    "https://ukcounciltax.co.uk/councils/hertsmere/",
+    "https://ukcounciltax.co.uk/councils/high-peak/",
+    "https://ukcounciltax.co.uk/councils/hillingdon/",
+    "https://ukcounciltax.co.uk/councils/hinckley-and-bosworth/",
+    "https://ukcounciltax.co.uk/councils/horsham/",
+    "https://ukcounciltax.co.uk/councils/hounslow/",
+    "https://ukcounciltax.co.uk/councils/huntingdonshire/",
+    "https://ukcounciltax.co.uk/councils/hyndburn/",
+    "https://ukcounciltax.co.uk/councils/ipswich/",
+    "https://ukcounciltax.co.uk/councils/isle-of-wight/",
+    "https://ukcounciltax.co.uk/councils/isles-of-scilly/",
+    "https://ukcounciltax.co.uk/councils/islington/",
+    "https://ukcounciltax.co.uk/councils/kensington-and-chelsea/",
+    "https://ukcounciltax.co.uk/councils/king-s-lynn-and-west-norfolk/",
+    "https://ukcounciltax.co.uk/councils/kingston-upon-hull-city-of/",
+    "https://ukcounciltax.co.uk/councils/kingston-upon-thames/",
+    "https://ukcounciltax.co.uk/councils/kirklees/",
+    "https://ukcounciltax.co.uk/councils/knowsley/",
+    "https://ukcounciltax.co.uk/councils/lambeth/",
+    "https://ukcounciltax.co.uk/councils/lancaster/",
+    "https://ukcounciltax.co.uk/councils/leeds/",
+    "https://ukcounciltax.co.uk/councils/leicester/",
+    "https://ukcounciltax.co.uk/councils/lewes/",
+    "https://ukcounciltax.co.uk/councils/lewisham/",
+    "https://ukcounciltax.co.uk/councils/lichfield/",
+    "https://ukcounciltax.co.uk/councils/lincoln/",
+    "https://ukcounciltax.co.uk/councils/liverpool/",
+    "https://ukcounciltax.co.uk/councils/luton/",
+    "https://ukcounciltax.co.uk/councils/maidstone/",
+    "https://ukcounciltax.co.uk/councils/maldon/",
+    "https://ukcounciltax.co.uk/councils/malvern-hills/",
+    "https://ukcounciltax.co.uk/councils/manchester/",
+    "https://ukcounciltax.co.uk/councils/mansfield/",
+    "https://ukcounciltax.co.uk/councils/medway/",
+    "https://ukcounciltax.co.uk/councils/melton/",
+    "https://ukcounciltax.co.uk/councils/merton/",
+    "https://ukcounciltax.co.uk/councils/mid-devon/",
+    "https://ukcounciltax.co.uk/councils/mid-suffolk/",
+    "https://ukcounciltax.co.uk/councils/mid-sussex/",
+    "https://ukcounciltax.co.uk/councils/middlesbrough/",
+    "https://ukcounciltax.co.uk/councils/milton-keynes/",
+    "https://ukcounciltax.co.uk/councils/mole-valley/",
+    "https://ukcounciltax.co.uk/councils/new-forest/",
+    "https://ukcounciltax.co.uk/councils/newark-and-sherwood/",
+    "https://ukcounciltax.co.uk/councils/newcastle-under-lyme/",
+    "https://ukcounciltax.co.uk/councils/newcastle-upon-tyne/",
+    "https://ukcounciltax.co.uk/councils/newham/",
+    "https://ukcounciltax.co.uk/councils/north-devon/",
+    "https://ukcounciltax.co.uk/councils/north-east-derbyshire/",
+    "https://ukcounciltax.co.uk/councils/north-east-lincolnshire/",
+    "https://ukcounciltax.co.uk/councils/north-hertfordshire/",
+    "https://ukcounciltax.co.uk/councils/north-kesteven/",
+    "https://ukcounciltax.co.uk/councils/north-lincolnshire/",
+    "https://ukcounciltax.co.uk/councils/north-norfolk/",
+    "https://ukcounciltax.co.uk/councils/north-northamptonshire/",
+    "https://ukcounciltax.co.uk/councils/north-somerset/",
+    "https://ukcounciltax.co.uk/councils/north-tyneside/",
+    "https://ukcounciltax.co.uk/councils/north-warwickshire/",
+    "https://ukcounciltax.co.uk/councils/north-west-leicestershire/",
+    "https://ukcounciltax.co.uk/councils/north-yorkshire/",
+    "https://ukcounciltax.co.uk/councils/northumberland/",
+    "https://ukcounciltax.co.uk/councils/norwich/",
+    "https://ukcounciltax.co.uk/councils/nottingham/",
+    "https://ukcounciltax.co.uk/councils/nuneaton-and-bedworth/",
+    "https://ukcounciltax.co.uk/councils/oadby-and-wigston/",
+    "https://ukcounciltax.co.uk/councils/oldham/",
+    "https://ukcounciltax.co.uk/councils/oxford/",
+    "https://ukcounciltax.co.uk/councils/pendle/",
+    "https://ukcounciltax.co.uk/councils/peterborough/",
+    "https://ukcounciltax.co.uk/councils/plymouth/",
+    "https://ukcounciltax.co.uk/councils/portsmouth/",
+    "https://ukcounciltax.co.uk/councils/preston/",
+    "https://ukcounciltax.co.uk/councils/reading/",
+    "https://ukcounciltax.co.uk/councils/redbridge/",
+    "https://ukcounciltax.co.uk/councils/redcar-and-cleveland/",
+    "https://ukcounciltax.co.uk/councils/redditch/",
+    "https://ukcounciltax.co.uk/councils/reigate-and-banstead/",
+    "https://ukcounciltax.co.uk/councils/ribble-valley/",
+    "https://ukcounciltax.co.uk/councils/richmond-upon-thames/",
+    "https://ukcounciltax.co.uk/councils/rochdale/",
+    "https://ukcounciltax.co.uk/councils/rochford/",
+    "https://ukcounciltax.co.uk/councils/rossendale/",
+    "https://ukcounciltax.co.uk/councils/rother/",
+    "https://ukcounciltax.co.uk/councils/rotherham/",
+    "https://ukcounciltax.co.uk/councils/rugby/",
+    "https://ukcounciltax.co.uk/councils/runnymede/",
+    "https://ukcounciltax.co.uk/councils/rushcliffe/",
+    "https://ukcounciltax.co.uk/councils/rushmoor/",
+    "https://ukcounciltax.co.uk/councils/rutland/",
+    "https://ukcounciltax.co.uk/councils/salford/",
+    "https://ukcounciltax.co.uk/councils/sandwell/",
+    "https://ukcounciltax.co.uk/councils/sefton/",
+    "https://ukcounciltax.co.uk/councils/sevenoaks/",
+    "https://ukcounciltax.co.uk/councils/sheffield/",
+    "https://ukcounciltax.co.uk/councils/shepway/",
+    "https://ukcounciltax.co.uk/councils/shropshire/",
+    "https://ukcounciltax.co.uk/councils/slough/",
+    "https://ukcounciltax.co.uk/councils/solihull/",
+    "https://ukcounciltax.co.uk/councils/somerset/",
+    "https://ukcounciltax.co.uk/councils/south-cambridgeshire/",
+    "https://ukcounciltax.co.uk/councils/south-derbyshire/",
+    "https://ukcounciltax.co.uk/councils/south-gloucestershire/",
+    "https://ukcounciltax.co.uk/councils/south-hams/",
+    "https://ukcounciltax.co.uk/councils/south-holland/",
+    "https://ukcounciltax.co.uk/councils/south-kesteven/",
+    "https://ukcounciltax.co.uk/councils/south-norfolk/",
+    "https://ukcounciltax.co.uk/councils/south-oxfordshire/",
+    "https://ukcounciltax.co.uk/councils/south-ribble/",
+    "https://ukcounciltax.co.uk/councils/south-staffordshire/",
+    "https://ukcounciltax.co.uk/councils/south-tyneside/",
+    "https://ukcounciltax.co.uk/councils/southampton/",
+    "https://ukcounciltax.co.uk/councils/southend-on-sea/",
+    "https://ukcounciltax.co.uk/councils/southwark/",
+    "https://ukcounciltax.co.uk/councils/spelthorne/",
+    "https://ukcounciltax.co.uk/councils/st-albans/",
+    "https://ukcounciltax.co.uk/councils/st-helens/",
+    "https://ukcounciltax.co.uk/councils/stafford/",
+    "https://ukcounciltax.co.uk/councils/staffordshire-moorlands/",
+    "https://ukcounciltax.co.uk/councils/stevenage/",
+    "https://ukcounciltax.co.uk/councils/stockport/",
+    "https://ukcounciltax.co.uk/councils/stockton-on-tees/",
+    "https://ukcounciltax.co.uk/councils/stoke-on-trent/",
+    "https://ukcounciltax.co.uk/councils/stratford-on-avon/",
+    "https://ukcounciltax.co.uk/councils/stroud/",
+    "https://ukcounciltax.co.uk/councils/sunderland/",
+    "https://ukcounciltax.co.uk/councils/surrey-heath/",
+    "https://ukcounciltax.co.uk/councils/sutton/",
+    "https://ukcounciltax.co.uk/councils/swale/",
+    "https://ukcounciltax.co.uk/councils/swindon/",
+    "https://ukcounciltax.co.uk/councils/tameside/",
+    "https://ukcounciltax.co.uk/councils/tamworth/",
+    "https://ukcounciltax.co.uk/councils/tandridge/",
+    "https://ukcounciltax.co.uk/councils/teignbridge/",
+    "https://ukcounciltax.co.uk/councils/telford-and-wrekin/",
+    "https://ukcounciltax.co.uk/councils/tendring/",
+    "https://ukcounciltax.co.uk/councils/test-valley/",
+    "https://ukcounciltax.co.uk/councils/tewkesbury/",
+    "https://ukcounciltax.co.uk/councils/thanet/",
+    "https://ukcounciltax.co.uk/councils/three-rivers/",
+    "https://ukcounciltax.co.uk/councils/thurrock/",
+    "https://ukcounciltax.co.uk/councils/tonbridge-and-malling/",
+    "https://ukcounciltax.co.uk/councils/torbay/",
+    "https://ukcounciltax.co.uk/councils/torridge/",
+    "https://ukcounciltax.co.uk/councils/tower-hamlets/",
+    "https://ukcounciltax.co.uk/councils/trafford/",
+    "https://ukcounciltax.co.uk/councils/tunbridge-wells/",
+    "https://ukcounciltax.co.uk/councils/uttlesford/",
+    "https://ukcounciltax.co.uk/councils/vale-of-white-horse/",
+    "https://ukcounciltax.co.uk/councils/wakefield/",
+    "https://ukcounciltax.co.uk/councils/walsall/",
+    "https://ukcounciltax.co.uk/councils/waltham-forest/",
+    "https://ukcounciltax.co.uk/councils/wandsworth/",
+    "https://ukcounciltax.co.uk/councils/warrington/",
+    "https://ukcounciltax.co.uk/councils/warwick/",
+    "https://ukcounciltax.co.uk/councils/watford/",
+    "https://ukcounciltax.co.uk/councils/waverley/",
+    "https://ukcounciltax.co.uk/councils/wealden/",
+    "https://ukcounciltax.co.uk/councils/welwyn-hatfield/",
+    "https://ukcounciltax.co.uk/councils/west-berkshire/",
+    "https://ukcounciltax.co.uk/councils/west-devon/",
+    "https://ukcounciltax.co.uk/councils/west-lancashire/",
+    "https://ukcounciltax.co.uk/councils/west-lindsey/",
+    "https://ukcounciltax.co.uk/councils/west-northamptonshire/",
+    "https://ukcounciltax.co.uk/councils/west-oxfordshire/",
+    "https://ukcounciltax.co.uk/councils/west-suffolk/",
+    "https://ukcounciltax.co.uk/councils/westminster/",
+    "https://ukcounciltax.co.uk/councils/westmorland-and-furness/",
+    "https://ukcounciltax.co.uk/councils/wigan/",
+    "https://ukcounciltax.co.uk/councils/wiltshire/",
+    "https://ukcounciltax.co.uk/councils/winchester/",
+    "https://ukcounciltax.co.uk/councils/windsor-and-maidenhead/",
+    "https://ukcounciltax.co.uk/councils/wirral/",
+    "https://ukcounciltax.co.uk/councils/woking/",
+    "https://ukcounciltax.co.uk/councils/wokingham/",
+    "https://ukcounciltax.co.uk/councils/wolverhampton/",
+    "https://ukcounciltax.co.uk/councils/worcester/",
+    "https://ukcounciltax.co.uk/councils/worthing/",
+    "https://ukcounciltax.co.uk/councils/wychavon/",
+    "https://ukcounciltax.co.uk/councils/wyre-forest/",
+    "https://ukcounciltax.co.uk/councils/wyre/",
+    "https://ukcounciltax.co.uk/councils/york/",
+    "https://ukcounciltax.co.uk/scotland/aberdeen-city/",
+    "https://ukcounciltax.co.uk/scotland/aberdeenshire/",
+    "https://ukcounciltax.co.uk/scotland/angus/",
+    "https://ukcounciltax.co.uk/scotland/argyll-and-bute/",
+    "https://ukcounciltax.co.uk/scotland/city-of-edinburgh/",
+    "https://ukcounciltax.co.uk/scotland/clackmannanshire/",
+    "https://ukcounciltax.co.uk/scotland/dumfries-and-galloway/",
+    "https://ukcounciltax.co.uk/scotland/dundee-city/",
+    "https://ukcounciltax.co.uk/scotland/east-ayrshire/",
+    "https://ukcounciltax.co.uk/scotland/east-dunbartonshire/",
+    "https://ukcounciltax.co.uk/scotland/east-lothian/",
+    "https://ukcounciltax.co.uk/scotland/east-renfrewshire/",
+    "https://ukcounciltax.co.uk/scotland/falkirk/",
+    "https://ukcounciltax.co.uk/scotland/fife/",
+    "https://ukcounciltax.co.uk/scotland/glasgow-city/",
+    "https://ukcounciltax.co.uk/scotland/highland/",
+    "https://ukcounciltax.co.uk/scotland/inverclyde/",
+    "https://ukcounciltax.co.uk/scotland/midlothian/",
+    "https://ukcounciltax.co.uk/scotland/moray/",
+    "https://ukcounciltax.co.uk/scotland/na-h-eileanan-siar/",
+    "https://ukcounciltax.co.uk/scotland/north-ayrshire/",
+    "https://ukcounciltax.co.uk/scotland/north-lanarkshire/",
+    "https://ukcounciltax.co.uk/scotland/orkney-islands/",
+    "https://ukcounciltax.co.uk/scotland/perth-and-kinross/",
+    "https://ukcounciltax.co.uk/scotland/renfrewshire/",
+    "https://ukcounciltax.co.uk/scotland/scottish-borders/",
+    "https://ukcounciltax.co.uk/scotland/shetland-islands/",
+    "https://ukcounciltax.co.uk/scotland/south-ayrshire/",
+    "https://ukcounciltax.co.uk/scotland/south-lanarkshire/",
+    "https://ukcounciltax.co.uk/scotland/stirling/",
+    "https://ukcounciltax.co.uk/scotland/west-dunbartonshire/",
+    "https://ukcounciltax.co.uk/scotland/west-lothian/",
+    "https://ukcounciltax.co.uk/wales/blaenau-gwent/",
+    "https://ukcounciltax.co.uk/wales/bridgend/",
+    "https://ukcounciltax.co.uk/wales/caerphilly/",
+    "https://ukcounciltax.co.uk/wales/cardiff/",
+    "https://ukcounciltax.co.uk/wales/carmarthenshire/",
+    "https://ukcounciltax.co.uk/wales/ceredigion/",
+    "https://ukcounciltax.co.uk/wales/conwy/",
+    "https://ukcounciltax.co.uk/wales/denbighshire/",
+    "https://ukcounciltax.co.uk/wales/flintshire/",
+    "https://ukcounciltax.co.uk/wales/gwynedd/",
+    "https://ukcounciltax.co.uk/wales/isle-of-anglesey/",
+    "https://ukcounciltax.co.uk/wales/merthyr-tydfil/",
+    "https://ukcounciltax.co.uk/wales/monmouthshire/",
+    "https://ukcounciltax.co.uk/wales/neath-port-talbot/",
+    "https://ukcounciltax.co.uk/wales/newport/",
+    "https://ukcounciltax.co.uk/wales/pembrokeshire/",
+    "https://ukcounciltax.co.uk/wales/powys/",
+    "https://ukcounciltax.co.uk/wales/rhondda-cynon-taf/",
+    "https://ukcounciltax.co.uk/wales/swansea/",
+    "https://ukcounciltax.co.uk/wales/torfaen/",
+    "https://ukcounciltax.co.uk/wales/vale-of-glamorgan/",
+    "https://ukcounciltax.co.uk/wales/wrexham/"
+  ]
+}
