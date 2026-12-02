@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { applyConstituencySnapshots } from "./sister-snapshots.mjs";
 
 const siteRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const outputPath = path.join(siteRoot, "src", "data", "registry", "constituencies.json");
@@ -97,6 +98,9 @@ for (const constituency of pcons) {
   };
 }
 
+// Sister addresses must be in the dated snapshots (data/sister-snapshots); this
+// also adds the ukelections key.
+applyConstituencySnapshots(records);
 fs.writeFileSync(outputPath, `${JSON.stringify(records, null, 2)}\n`);
 // The published copy that sister sites read at /data/registry/constituencies.json.
 fs.writeFileSync(path.join(siteRoot, "public", "data", "registry", "constituencies.json"), `${JSON.stringify(records, null, 2)}\n`);
