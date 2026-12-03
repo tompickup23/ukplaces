@@ -64,9 +64,18 @@ for (const [site, entry] of Object.entries(manifest.sites)) {
   for (const url of snapshot.urls) assert.ok(new RegExp(snapshot.keep).test(new URL(url).pathname), `${site} ${url} is on a kept route`);
 }
 
+// Every file in the folder is a snapshot or the ward evidence the manifest names.
+const evidenceEntry = manifest.evidence?.ukelectionsWards;
+assert.ok(evidenceEntry && loaded.evidence, "the manifest names the UK Elections ward evidence");
+assert.deepEqual(
+  fs.readdirSync(path.join(siteRoot, "data", "sister-snapshots")).sort(),
+  ["manifest.json", evidenceEntry.file, ...Object.values(manifest.sites).map((entry) => entry.file)].sort(),
+  "the snapshot folder holds only the files the manifest names",
+);
+
 // Freshness.
 const today = process.env.REGISTRY_TODAY ?? new Date().toISOString().slice(0, 10);
-assert.deepEqual(staleSnapshots(manifest.sites, manifest.maxAgeDays, today), [], `snapshots are within ${manifest.maxAgeDays} days of ${today}`);
+assert.deepEqual(staleSnapshots({ ...manifest.sites, ukelectionsWards: { accessedDate: evidenceEntry.read } }, manifest.maxAgeDays, today), [], `snapshots are within ${manifest.maxAgeDays} days of ${today}`);
 assert.equal(staleSnapshots({ example: { accessedDate: "2026-01-01" } }, 45, "2026-02-16").length, 1, "the freshness check fails a snapshot 46 days old");
 assert.equal(staleSnapshots({ example: { accessedDate: "2026-01-01" } }, 45, "2026-02-15").length, 0, "the freshness check passes a snapshot 45 days old");
 
