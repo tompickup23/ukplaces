@@ -560,9 +560,9 @@
     "reorganisation": null,
     "coverage": {
       "ukelections": {
-        "hasPage": false,
-        "slug": null,
-        "url": null
+        "hasPage": true,
+        "slug": "kingston-upon-hull",
+        "url": "https://ukelections.co.uk/seats/kingston-upon-hull/"
       },
       "ukdemographics": {
         "hasPage": true,
@@ -9357,9 +9357,9 @@
     "reorganisation": null,
     "coverage": {
       "ukelections": {
-        "hasPage": false,
-        "slug": null,
-        "url": null
+        "hasPage": true,
+        "slug": "city-of-lincoln",
+        "url": "https://ukelections.co.uk/seats/city-of-lincoln/"
       },
       "ukdemographics": {
         "hasPage": true,
