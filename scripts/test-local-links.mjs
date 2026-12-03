@@ -28,6 +28,10 @@ assert.equal(data.source.url, "https://local-links-manager.publishing.service.go
 assert.equal(data.source.licence, "Open Government Licence v3.0");
 assert.match(data.source.exportDate, /^\d{4}-\d{2}-\d{2}$/);
 assert.match(data.checkedOn, /^\d{4}-\d{2}-\d{2}$/);
+assert.match(data.source.sha256, /^[a-f0-9]{64}$/, "the full export bytes have a source hash");
+assert.equal(new Date(data.source.retrievedAt).toISOString().slice(0, 10), data.source.retrievedOn);
+assert.equal(new Date(data.source.lastModified).toISOString().slice(0, 10), data.source.exportDate);
+assert.ok(data.source.totalRows > 0, "the export contains source rows");
 assert.deepEqual(data.services.map(({ id, lgsl, lgil, title }) => [id, lgsl, lgil, title]), [
   ["councilTax", 57, 8, "Pay your Council Tax"],
   ["bins", 524, 8, "Find out your rubbish collection day"],

@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { EXPORT_URL, fetchLocalLinksExport } from "./local-links-export.mjs";
+import { fetchLocalLinksExport } from "./local-links-export.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -107,7 +107,7 @@ for (const [gss, record] of Object.entries(places)) {
 }
 
 const output = {
-  source: { name: "GOV.UK Local Links Manager", url: EXPORT_URL, exportDate: lastModified, licence: "Open Government Licence v3.0" },
+  source: { ...exportSource, exportDate: lastModified },
   checkedOn: today,
   services: SERVICES,
   places,

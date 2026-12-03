@@ -44,6 +44,7 @@ export async function fetchLocalLinksExport() {
       url: EXPORT_URL,
       lastModified,
       retrievedOn: new Date().toISOString().slice(0, 10),
+      retrievedAt: new Date().toISOString(),
       sha256: createHash("sha256").update(bytes).digest("hex"),
       licence: "Open Government Licence v3.0",
       columns: EXPORT_COLUMNS,
