@@ -70,7 +70,11 @@
             "ukelections": { "$ref": "#/$defs/coverage" },
             "ukdemographics": { "$ref": "#/$defs/coverage" },
             "aidoge": { "$ref": "#/$defs/coverage" },
-            "asylumstats": { "$ref": "#/$defs/coverage" }
+            "asylumstats": { "$ref": "#/$defs/coverage" },
+            "ukfoodhygiene": { "$ref": "#/$defs/coverage" },
+            "ukcouncils": { "$ref": "#/$defs/coverage" },
+            "ukcounciltax": { "$ref": "#/$defs/coverage" },
+            "ukschoolholidaydates": { "$ref": "#/$defs/coverage" }
           }
         }
       }

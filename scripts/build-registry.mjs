@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { displayNameFor, searchNamesFor, shortNameFor } from "./place-names.mjs";
 import { countyFor } from "./county-reference.mjs";
+import { applyPlaceSnapshots, placeSites } from "./sister-snapshots.mjs";
 import { authorityIndex, readOfficialNameInputs, resolveOfficialName, validateOfficialNames } from "./official-names.mjs";
 
 const { reference: officialNameReference, predecessors } = readOfficialNameInputs();
@@ -39,7 +40,6 @@ const sourcePaths = {
   crosswalk: "/Users/tompickup/aidoge-site/data/shared/council_crosswalk.json",
   sisterLinks: "/Users/tompickup/aidoge-site/data/sister-links.json",
   summaries: "/Users/tompickup/aidoge-site/data/summaries",
-  ukelections: "/Users/tompickup/ukelections/data/identity/council-slug-to-lad24.json",
   ukdemographics: "/Users/tompickup/ukdemographics/src/data/live/ethnic-projections.json",
   asylumstats: "/Users/tompickup/asylumstats/data/marts/uk_routes/local-route-latest.json",
   reorganisation: "/Users/tompickup/ukelections/data/geography/lancashire-unitaries.json",
@@ -49,7 +49,6 @@ const sourcePaths = {
 };
 
 const sourceUrls = {
-  ukelections: "https://ukelections.co.uk/seats/",
   ukdemographics: "https://ukdemographics.co.uk/places/",
   aidoge: "https://aidoge.co.uk/councils/",
   asylumstats: "https://asylumstats.co.uk/places/",
@@ -96,7 +95,6 @@ function coverage(hasPage, slug, baseUrl) {
 
 const crosswalk = readJson(sourcePaths.crosswalk);
 const sisterLinks = readJson(sourcePaths.sisterLinks);
-const ukelections = readJson(sourcePaths.ukelections);
 const ukdemographics = readJson(sourcePaths.ukdemographics);
 const asylumstats = readJson(sourcePaths.asylumstats);
 const reorganisation = readJson(sourcePaths.reorganisation);
@@ -144,15 +142,6 @@ for (const area of Object.values(ukdemographics.areas)) {
   ukdemographicsBySlug.set(slug, area);
 }
 for (const slug of ukdemographicsSlugClashes) ukdemographicsBySlug.delete(slug);
-
-const ukelectionsByGss = new Map();
-for (const [slug, match] of Object.entries(ukelections.map)) {
-  if (!match.lad24cd || match.match_type === "fuzzy" || slug === "surrey") continue;
-  if (ukelectionsByGss.has(match.lad24cd)) {
-    throw new Error(`Multiple UK Elections slugs map to ${match.lad24cd}.`);
-  }
-  ukelectionsByGss.set(match.lad24cd, slug);
-}
 
 const aidogeByGss = new Map();
 for (const row of crosswalkRows) {
@@ -212,7 +201,6 @@ for (const area of [...asylumAreas].sort((left, right) => left.areaCode.localeCo
 
   if (gss.startsWith("E07") && county && !parentGss) unresolvedParents.push(`${gss} (${county})`);
 
-  const ukeSlug = ukelectionsByGss.get(gss) ?? null;
   const ukdArea = ukdemographics.areas[gss] ?? ukdemographicsBySlug.get(defaultSlug) ?? null;
   const ukdSlug = ukdArea ? slugifyPublishedName(ukdArea.areaName) : null;
   const asylumSlug = slugifyPublishedName(area.areaName);
@@ -233,7 +221,9 @@ for (const area of [...asylumAreas].sort((left, right) => left.areaCode.localeCo
     wikidata: wikidataByGss[gss] ?? null,
     reorganisation: reorganisationBySlug.get(slug) ?? null,
     coverage: {
-      ukelections: coverage(Boolean(ukeSlug), ukeSlug, sourceUrls.ukelections),
+      // Set by applyPlaceSnapshots from the UK Elections ward evidence
+      // (data/sister-snapshots/ukelections-wards-<date>.json, scripts/uke-identity.mjs).
+      ukelections: coverage(false),
       ukdemographics: coverage(Boolean(ukdSlug), ukdSlug, sourceUrls.ukdemographics),
       aidoge: coverage(Boolean(aidogeMatch), aidogeMatch?.id ?? null, sourceUrls.aidoge),
       asylumstats: coverage(true, asylumSlug, sourceUrls.asylumstats),
@@ -256,6 +246,10 @@ for (const parentGss of [...new Set(Object.values(registry).map((place) => place
   };
 }
 validateOfficialNames({ places: registry, counties: countyCouncils, predecessors, reference: officialNameReference });
+// Every sister address must be in that site's dated snapshot (data/sister-snapshots);
+// this also sets the UK Elections key from its ward evidence and adds the UK
+// Councils, UK Council Tax and school holiday keys.
+applyPlaceSnapshots(registry, countyCouncils);
 fs.writeFileSync(path.join(registryDir, "county-councils.json"), `${JSON.stringify(countyCouncils, null, 2)}\n`);
 
 if (unresolvedParents.length) {
@@ -267,7 +261,7 @@ fs.writeFileSync(outputPath, `${JSON.stringify(registry, null, 2)}\n`);
 fs.writeFileSync(path.join(siteRoot, "public", "data", "registry", "places.json"), `${JSON.stringify(registry, null, 2)}\n`);
 
 const coverageCounts = Object.fromEntries(
-  ["ukelections", "ukdemographics", "aidoge", "asylumstats", "ukfoodhygiene"].map((source) => [
+  placeSites.map((source) => [
     source,
     Object.values(registry).filter((place) => place.coverage[source].hasPage).length,
   ]),

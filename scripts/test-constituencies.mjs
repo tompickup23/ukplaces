@@ -18,7 +18,9 @@ assert.equal(new Set(entries.map(([slug]) => slug)).size, entries.length, "every
 assert.equal(new Set(entries.map(([, record]) => record.slug)).size, entries.length, "every record slug must be unique");
 
 for (const [slug, record] of entries) {
-  assert.equal(dates[slug]?.sha256, createHash("sha256").update(JSON.stringify(record)).digest("hex"), `${slug} content date matches its record`);
+  // Same hash as build-constituency-dates.mjs: the unprinted ukelections key is left out.
+  const { ukelections, ...shown } = record;
+  assert.equal(dates[slug]?.sha256, createHash("sha256").update(JSON.stringify(shown)).digest("hex"), `${slug} content date matches its record`);
   assert.match(dates[slug].date, /^\d{4}-\d{2}-\d{2}$/, `${slug} content date is recorded`);
   assert.match(dates[slug].revision, /^[a-f0-9]{40}$/, `${slug} has a provenance commit`);
   assert.equal(record.slug, slug, `${slug} must match its registry key`);
@@ -29,6 +31,9 @@ for (const [slug, record] of entries) {
   assert.match(record.pcon24cd ?? "", /^(?:E14|S14|W07|N05)\d{6}$/, `${slug} has a PCON code`);
   assert.equal(typeof record.ukdemographics.hasPage, "boolean", `${slug} has a demographics coverage flag`);
   assert.equal(record.result.url, `https://ukelections.co.uk/seats/parliament/${slug}/`, `${slug} has the confirmed election URL`);
+  assert.equal(typeof record.ukelections.hasPage, "boolean", `${slug} has an elections coverage flag`);
+  if (record.ukelections.hasPage) assert.deepEqual(record.ukelections, { hasPage: true, slug, url: record.result.url }, `${slug} elections key repeats the result URL`);
+  else assert.deepEqual(record.ukelections, { hasPage: false, slug: null, url: null }, `${slug} has a null elections key when not confirmed`);
 
 
   if (record.ukdemographics.hasPage) {
