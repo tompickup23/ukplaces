@@ -2,10 +2,26 @@
   "source": {
     "name": "GOV.UK Local Links Manager",
     "url": "https://local-links-manager.publishing.service.gov.uk/data/links_to_services_provided_by_local_authorities.csv",
-    "exportDate": "2026-11-11",
-    "licence": "Open Government Licence v3.0"
+    "lastModified": "Wed, 02 Dec 2026 03:00:05 GMT",
+    "retrievedOn": "2026-12-03",
+    "retrievedAt": "2026-12-03T02:08:22.348Z",
+    "sha256": "a0af1605d9af64823a709ee48c334780b44fedd1ea60838ec6f220dbe5a8f000",
+    "licence": "Open Government Licence v3.0",
+    "columns": [
+      "Authority Name",
+      "GSS",
+      "Description",
+      "LGSL",
+      "LGIL",
+      "URL",
+      "Title",
+      "Supported by GOV.UK"
+    ],
+    "rowNumbering": "CSV record number, with the header as row 1",
+    "totalRows": 45438,
+    "exportDate": "2026-12-02"
   },
-  "checkedOn": "2026-11-11",
+  "checkedOn": "2026-12-03",
   "services": [
     {
       "id": "councilTax",
@@ -62,13 +78,13 @@
       "since": "2026-09-28"
     },
     "E06000004": {
-      "links": {},
-      "notes": {
-        "councilTax": "Not published: HTTP 403",
-        "bins": "Not published: HTTP 403"
+      "links": {
+        "councilTax": "https://www.stockton.gov.uk/how-to-pay-your-Council-Tax-bill",
+        "bins": "https://www.stockton.gov.uk/bins-rubbish-and-recycling"
       },
-      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-      "since": null
+      "notes": {},
+      "sha256": "a22fb61ae155c0d5a874d651e3ce3543d43b7045369642c32ecf03ed647cfee2",
+      "since": "2026-12-03"
     },
     "E06000005": {
       "links": {
@@ -80,13 +96,14 @@
       "since": "2026-09-28"
     },
     "E06000006": {
-      "links": {},
+      "links": {
+        "councilTax": "https://www.halton.gov.uk/council-tax-and-benefits"
+      },
       "notes": {
-        "councilTax": "Not published: HTTP 404",
         "bins": "Not published: redirects to the home page"
       },
-      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-      "since": null
+      "sha256": "daeea6cc44fcaf8fd8376cf1413d8772d4ce1aa36850e29db8e73c215112e5b4",
+      "since": "2026-12-03"
     },
     "E06000007": {
       "links": {
@@ -341,13 +358,14 @@
       "since": "2026-09-28"
     },
     "E06000037": {
-      "links": {},
+      "links": {
+        "councilTax": "https://www.westberks.gov.uk/pay-council-tax"
+      },
       "notes": {
-        "councilTax": "Not published: HTTP 403",
         "bins": "Not published: HTTP 403"
       },
-      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-      "since": null
+      "sha256": "35f172152ea89db984cdc7f492470574d1cc6dc711c56dafa3355b79381f788c",
+      "since": "2026-12-03"
     },
     "E06000038": {
       "links": {
@@ -424,13 +442,12 @@
     },
     "E06000046": {
       "links": {
-        "councilTax": "https://www.iow.gov.uk/ctinfo"
+        "councilTax": "https://www.iow.gov.uk/ctinfo",
+        "bins": "https://www.iow.gov.uk/recyclingandwaste"
       },
-      "notes": {
-        "bins": "Not published: HTTP 403"
-      },
-      "sha256": "3c71e1ada629c20ef4578af8f32a0b6a558e02e49f64e4409f37bfac113cb73c",
-      "since": "2026-11-11"
+      "notes": {},
+      "sha256": "fc3a4ef55eb6fae39b9f7382563bdf6bf45b2d60f3a6cc167ea25809617e9126",
+      "since": "2026-12-03"
     },
     "E06000047": {
       "links": {
@@ -488,12 +505,13 @@
     },
     "E06000054": {
       "links": {
-        "councilTax": "https://www.wiltshire.gov.uk/article/7067/Paying-your-council-tax",
         "bins": "https://ilambassadorformsprod.azurewebsites.net/wastecollectiondays/index"
       },
-      "notes": {},
-      "sha256": "10ddbc7ddb32ede628e062d5846396df0f541bbe449076b715dfdabd3ed32605",
-      "since": "2026-11-11"
+      "notes": {
+        "councilTax": "Not published: HTTP 403"
+      },
+      "sha256": "34658628f5426e70640b61261207177583f2ed91c48bfbd2e6f5012e25ae61dc",
+      "since": "2026-12-03"
     },
     "E06000055": {
       "links": {
@@ -623,14 +641,13 @@
       "since": "2026-11-11"
     },
     "E07000010": {
-      "links": {
-        "councilTax": "https://www.fenland.gov.uk/counciltax"
-      },
+      "links": {},
       "notes": {
+        "councilTax": "Not published: HTTP 403",
         "bins": "Not published: HTTP 403"
       },
-      "sha256": "9d42a250c6523a05c0c7d5657123e286328a758481a4261b4ec921eca851b336",
-      "since": "2026-11-11"
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "since": null
     },
     "E07000011": {
       "links": {
@@ -706,13 +723,13 @@
       "since": "2026-09-28"
     },
     "E07000038": {
-      "links": {
-        "councilTax": "https://www.ne-derbyshire.gov.uk/council-tax/how-to-pay",
-        "bins": "https://www.ne-derbyshire.gov.uk/bins-and-recycling/bin-collection-dates"
+      "links": {},
+      "notes": {
+        "councilTax": "Not published: HTTP 403",
+        "bins": "Not published: HTTP 403"
       },
-      "notes": {},
-      "sha256": "0e8fc485d929c0d63a03a49af52c91eedc86b13e742b426370f91d0ffe9845fd",
-      "since": "2026-11-11"
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "since": null
     },
     "E07000039": {
       "links": {
@@ -798,14 +815,13 @@
       "since": "2026-11-11"
     },
     "E07000061": {
-      "links": {
-        "councilTax": "https://www.lewes-eastbourne.gov.uk/pay-your-council-tax"
-      },
+      "links": {},
       "notes": {
+        "councilTax": "Not published: HTTP 403",
         "bins": "Not published: HTTP 403"
       },
-      "sha256": "e443f462da7eafc8f113f0be4256c1259801f8a508c4a02aca40ad3c6b9f8a22",
-      "since": "2026-11-11"
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "since": null
     },
     "E07000062": {
       "links": {
@@ -818,13 +834,13 @@
       "since": "2026-09-28"
     },
     "E07000063": {
-      "links": {
-        "councilTax": "https://www.lewes-eastbourne.gov.uk/pay-your-council-tax",
-        "bins": "https://www.lewes-eastbourne.gov.uk/article/1163/Household-waste-collection-service"
+      "links": {},
+      "notes": {
+        "councilTax": "Not published: HTTP 403",
+        "bins": "Not published: HTTP 403"
       },
-      "notes": {},
-      "sha256": "6477f2baa965d2e7415ddb15192fb490df401ef6096b3335eb12c1b055ae5a92",
-      "since": "2026-11-11"
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "since": null
     },
     "E07000064": {
       "links": {
@@ -1078,12 +1094,13 @@
     },
     "E07000091": {
       "links": {
-        "councilTax": "https://www.newforest.gov.uk/paycounciltax",
         "bins": "https://www.newforest.gov.uk/rubbish"
       },
-      "notes": {},
-      "sha256": "282328c1cde27ceb83a5896d181d65910fe78e5a8969297da4274ec2f911c223",
-      "since": "2026-11-11"
+      "notes": {
+        "councilTax": "Not published: HTTP 403"
+      },
+      "sha256": "56b5d0750bcfd29f83e7d03fdb2296841caf77358f899704bd2094f8fe5b6d1c",
+      "since": "2026-12-03"
     },
     "E07000092": {
       "links": {
@@ -1457,24 +1474,23 @@
       "since": "2026-09-28"
     },
     "E07000136": {
-      "links": {
-        "councilTax": "https://www.boston.gov.uk/PayYourCouncilTax"
-      },
+      "links": {},
       "notes": {
+        "councilTax": "Not published: HTTP 403",
         "bins": "Not published: fetch failed"
       },
-      "sha256": "76cfbeca618c8f6e4b6bd751e135e75327d4748a1b35754898f17546af79fe16",
-      "since": "2026-11-11"
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "since": null
     },
     "E07000137": {
       "links": {
-        "bins": "https://www.e-lindsey.gov.uk/mywastecollections"
+        "councilTax": "https://www.e-lindsey.gov.uk/payyourcounciltax"
       },
       "notes": {
-        "councilTax": "Not published: HTTP 403"
+        "bins": "Not published: HTTP 403"
       },
-      "sha256": "cf2ea0d85d1c1b94c491ee505ea598dd269ebdebc42ae6295054c647a869222c",
-      "since": "2026-11-11"
+      "sha256": "388663c60ad181fae8f779131545d9dd920272217dbe9716a42830548d3ad194",
+      "since": "2026-12-03"
     },
     "E07000138": {
       "links": {
@@ -1495,13 +1511,14 @@
       "since": "2026-09-28"
     },
     "E07000140": {
-      "links": {},
+      "links": {
+        "councilTax": "https://www.sholland.gov.uk/article/5423/Ways-to-pay-us"
+      },
       "notes": {
-        "councilTax": "Not published: HTTP 403",
         "bins": "Not published: fetch failed"
       },
-      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-      "since": null
+      "sha256": "ac5d9e44ec2200a1bca7425362e8ba6186cd09393846fdee4f4b3809743a8c04",
+      "since": "2026-12-03"
     },
     "E07000141": {
       "links": {
@@ -1543,13 +1560,12 @@
     },
     "E07000145": {
       "links": {
+        "councilTax": "https://www.great-yarmouth.gov.uk/article/2561/How-do-I-pay-my-Council-Tax",
         "bins": "http://www.great-yarmouth.gov.uk/rubbish-and-recycling"
       },
-      "notes": {
-        "councilTax": "Not published: HTTP 403"
-      },
-      "sha256": "1703c6a1881f59f965d61eb2d7be192bf5a6af72ba24a778f2cade81339b2d95",
-      "since": "2026-11-11"
+      "notes": {},
+      "sha256": "de2d5507c6ca0719762a845dc59c95973a5a755a329e7c7658cb284a0e876b15",
+      "since": "2026-12-03"
     },
     "E07000146": {
       "links": {
@@ -1821,13 +1837,13 @@
       "since": "2026-09-28"
     },
     "E07000209": {
-      "links": {
-        "councilTax": "https://www.guildford.gov.uk/article/25772/Pay-your-council-tax-by-direct-debit",
-        "bins": "https://www.guildford.gov.uk/recycling"
+      "links": {},
+      "notes": {
+        "councilTax": "Not published: fetch failed",
+        "bins": "Not published: fetch failed"
       },
-      "notes": {},
-      "sha256": "536c53d8b1ee90c9c5f5d54a6e2c15fc345f488a3308bcf85d653978fd73e4d4",
-      "since": "2026-11-11"
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "since": null
     },
     "E07000210": {
       "links": {
@@ -2300,16 +2316,6 @@
       "since": null
     },
     "E08000023": {
-      "links": {
-        "bins": "https://www.southtyneside.gov.uk/article/935/Bins-and-recycling"
-      },
-      "notes": {
-        "councilTax": "Not published: HTTP 403"
-      },
-      "sha256": "0cf8c4a94e04de608f50c90ef252c951fe9082ff9f8963f2914f67359829ae73",
-      "since": "2026-11-11"
-    },
-    "E08000024": {
       "links": {},
       "notes": {
         "councilTax": "Not published: HTTP 403",
@@ -2317,6 +2323,16 @@
       },
       "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
       "since": null
+    },
+    "E08000024": {
+      "links": {
+        "bins": "http://www.sunderland.gov.uk/bindays"
+      },
+      "notes": {
+        "councilTax": "Not published: HTTP 403"
+      },
+      "sha256": "e09d6b025ed08edb51ab0421b975943b0d72f6549bb6bdf59da4399eeab0b66a",
+      "since": "2026-12-03"
     },
     "E08000025": {
       "links": {
@@ -2430,14 +2446,13 @@
       "since": "2026-09-28"
     },
     "E08000037": {
-      "links": {
-        "councilTax": "https://www.gateshead.gov.uk/article/2760/Pay-your-Council-Tax"
-      },
+      "links": {},
       "notes": {
+        "councilTax": "Not published: HTTP 403",
         "bins": "Not published: HTTP 403"
       },
-      "sha256": "6850aaf8f7eb96a6f84dfeb89f550933b7840f64c23b1265f90aed10bf405c54",
-      "since": "2026-11-11"
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "since": null
     },
     "E08000038": {
       "links": {
@@ -2453,14 +2468,15 @@
     },
     "E08000039": {
       "links": {
-        "councilTax": "https://www.sheffield.gov.uk/council-tax/pay-council-tax"
+        "councilTax": "https://www.sheffield.gov.uk/council-tax/pay-council-tax",
+        "bins": "https://www.veolia.co.uk/sheffield/collections/collection-day-finder"
       },
       "notes": {
         "councilTax": "Listed under the previous code E08000019",
-        "bins": "Not published: redirects to the home page"
+        "bins": "Listed under the previous code E08000019"
       },
-      "sha256": "0da47901b9e3f018bc47f701da7deca6a8a1d951565e815f202b472f7b485707",
-      "since": "2026-09-28"
+      "sha256": "1b2cfa14d9f9d2bc8c378cf34ed78c48ce679323c9c7cfb432af6fe8241ee7b5",
+      "since": "2026-12-03"
     },
     "E09000001": {
       "links": {
@@ -2819,12 +2835,12 @@
       "since": "2026-09-28"
     },
     "N09000008": {
-      "links": {
-        "bins": "https://www.midandeastantrim.gov.uk/resident/waste-recycling/collection-dates"
+      "links": {},
+      "notes": {
+        "bins": "Not published: HTTP 404"
       },
-      "notes": {},
-      "sha256": "99e597deb7b383ce82f9ff42a6e2feb62ca0c945f3ba8373b9d0d7b922af542c",
-      "since": "2026-09-28"
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "since": null
     },
     "N09000009": {
       "links": {
@@ -2966,13 +2982,12 @@
     },
     "S12000023": {
       "links": {
-        "councilTax": "https://www.orkney.gov.uk/benefits-council-tax-and-money"
+        "councilTax": "https://www.orkney.gov.uk/benefits-council-tax-and-money",
+        "bins": "http://www.orkney.gov.uk/Service-Directory/R/rubbish-and-recycling.htm"
       },
-      "notes": {
-        "bins": "Not published: HTTP 404"
-      },
-      "sha256": "914bf13b1ba9f00010828f6cdf4da6710f1fa56f37cc246c3137a06ccda6b125",
-      "since": "2026-11-11"
+      "notes": {},
+      "sha256": "52315370169b9350f4011a6c12965fbb2ec5a179d83b17b0aa8b848229aac16b",
+      "since": "2026-12-03"
     },
     "S12000026": {
       "links": {
@@ -2997,7 +3012,7 @@
         "councilTax": "https://www.south-ayrshire.gov.uk/pay-council-tax"
       },
       "notes": {
-        "bins": "Not published: HTTP 404"
+        "bins": "Not published: HTTP 403"
       },
       "sha256": "2291f17cb31004a2b1725b1000ac215a12ec2b7f695ec5b1e902c4eb6340d0b5",
       "since": "2026-11-11"
@@ -3238,14 +3253,13 @@
       "since": "2026-09-28"
     },
     "W06000011": {
-      "links": {
-        "councilTax": "https://www.swansea.gov.uk/paycounciltax?lang=en"
-      },
+      "links": {},
       "notes": {
+        "councilTax": "Not published: HTTP 403",
         "bins": "Not published: HTTP 403"
       },
-      "sha256": "42bb0cf3eb9c8b28bf3b912e77971e02db85f55073363a2c214539247f15196c",
-      "since": "2026-11-11"
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "since": null
     },
     "W06000012": {
       "links": {
@@ -3277,14 +3291,13 @@
       "since": "2026-09-28"
     },
     "W06000015": {
-      "links": {
-        "bins": "https://www.cardiff.gov.uk/collections"
-      },
+      "links": {},
       "notes": {
-        "councilTax": "Not published: HTTP 403"
+        "councilTax": "Not published: HTTP 403",
+        "bins": "Not published: HTTP 403"
       },
-      "sha256": "4418376eaa43195a926a8aea179758305110d237d71f46e10922bbed5be956d3",
-      "since": "2026-11-11"
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "since": null
     },
     "W06000016": {
       "links": {
@@ -3296,13 +3309,13 @@
       "since": "2026-09-28"
     },
     "W06000018": {
-      "links": {
-        "councilTax": "https://www.caerphilly.gov.uk/services/council-tax/pay-your-bill",
-        "bins": "http://www.caerphilly.gov.uk/site.aspx?s=ZIyINmF1JYMpiIuezYGXDQ=="
+      "links": {},
+      "notes": {
+        "councilTax": "Not published: HTTP 404",
+        "bins": "Not published: HTTP 403"
       },
-      "notes": {},
-      "sha256": "38005ec6555b2bfbd1904c2ca32b4d5c1297c21e35eab7701a6fb8f754e97ef0",
-      "since": "2026-09-28"
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "since": null
     },
     "W06000019": {
       "links": {
@@ -3315,12 +3328,12 @@
     },
     "W06000020": {
       "links": {
-        "councilTax": "https://www.torfaen.gov.uk/en/CouncilTaxAndBenefits/CouncilTax/Counciltax-generalinformation/Council-Tax.aspx",
+        "councilTax": "https://www.torfaen.gov.uk/en/council-tax-benefits-and-money",
         "bins": "http://www.torfaen.gov.uk/en/RubbishAndRecycling/Householdwaste-rubbishcollections/Bin-Collection-Days.aspx"
       },
       "notes": {},
-      "sha256": "74bf8732e816edd8eb4af78532c2ea9d72d46b8d92e21cd52b9219e3df1473f8",
-      "since": "2026-09-28"
+      "sha256": "a063e74e71cf6bdc3b75ac120ae81266332b11a61b5f074854b0e58089e6c4e1",
+      "since": "2026-12-03"
     },
     "W06000021": {
       "links": {
