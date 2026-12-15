@@ -44,7 +44,7 @@
   },
   "coverage": {
     "places": {
-      "ukelections": 143,
+      "ukelections": 145,
       "ukdemographics": 318,
       "aidoge": 234,
       "asylumstats": 361,
@@ -60,6 +60,13 @@
     "constituencies": {
       "ukelections": 650,
       "ukdemographics": 631
+    }
+  },
+  "evidence": {
+    "ukelectionsWards": {
+      "file": "ukelections-wards-2026-12-03.json",
+      "read": "2026-12-03",
+      "commit": "bce932c0e89db7f5a67a478be0e7ce5015da4bc6"
     }
   }
 }
