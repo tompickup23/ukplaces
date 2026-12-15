@@ -1,0 +1,1799 @@
+{
+  "site": "ukcouncils",
+  "kind": "index",
+  "start": "https://ukcouncils.co.uk/council-index.json",
+  "keep": "^\\/councils\\/[^/]+\\/$",
+  "accessedDate": "2026-12-02",
+  "reads": [
+    {
+      "url": "https://ukcouncils.co.uk/council-index.json",
+      "finalUrl": "https://ukcouncils.co.uk/council-index.json",
+      "status": 200,
+      "accessed": "2026-12-02T22:22:40.719Z",
+      "bytes": 77906,
+      "sha256": "f25eb7dc58ebd4e0c39ededfb987bbb8d53580a5b2f91c45fa9ae75008165407"
+    }
+  ],
+  "allUrlCount": 296,
+  "urlCount": 296,
+  "entries": [
+    {
+      "gss": null,
+      "slug": "adur",
+      "url": "https://ukcouncils.co.uk/councils/adur/"
+    },
+    {
+      "gss": null,
+      "slug": "amber-valley",
+      "url": "https://ukcouncils.co.uk/councils/amber-valley/"
+    },
+    {
+      "gss": null,
+      "slug": "arun",
+      "url": "https://ukcouncils.co.uk/councils/arun/"
+    },
+    {
+      "gss": null,
+      "slug": "ashfield",
+      "url": "https://ukcouncils.co.uk/councils/ashfield/"
+    },
+    {
+      "gss": null,
+      "slug": "ashford",
+      "url": "https://ukcouncils.co.uk/councils/ashford/"
+    },
+    {
+      "gss": null,
+      "slug": "babergh",
+      "url": "https://ukcouncils.co.uk/councils/babergh/"
+    },
+    {
+      "gss": null,
+      "slug": "barking-and-dagenham",
+      "url": "https://ukcouncils.co.uk/councils/barking-and-dagenham/"
+    },
+    {
+      "gss": null,
+      "slug": "barnet",
+      "url": "https://ukcouncils.co.uk/councils/barnet/"
+    },
+    {
+      "gss": null,
+      "slug": "barnsley",
+      "url": "https://ukcouncils.co.uk/councils/barnsley/"
+    },
+    {
+      "gss": null,
+      "slug": "basildon",
+      "url": "https://ukcouncils.co.uk/councils/basildon/"
+    },
+    {
+      "gss": null,
+      "slug": "basingstoke-and-deane",
+      "url": "https://ukcouncils.co.uk/councils/basingstoke-and-deane/"
+    },
+    {
+      "gss": null,
+      "slug": "bassetlaw",
+      "url": "https://ukcouncils.co.uk/councils/bassetlaw/"
+    },
+    {
+      "gss": null,
+      "slug": "bath-and-north-east-somerset",
+      "url": "https://ukcouncils.co.uk/councils/bath-and-north-east-somerset/"
+    },
+    {
+      "gss": null,
+      "slug": "bedford",
+      "url": "https://ukcouncils.co.uk/councils/bedford/"
+    },
+    {
+      "gss": null,
+      "slug": "bexley",
+      "url": "https://ukcouncils.co.uk/councils/bexley/"
+    },
+    {
+      "gss": null,
+      "slug": "birmingham",
+      "url": "https://ukcouncils.co.uk/councils/birmingham/"
+    },
+    {
+      "gss": null,
+      "slug": "blaby",
+      "url": "https://ukcouncils.co.uk/councils/blaby/"
+    },
+    {
+      "gss": null,
+      "slug": "blackburn-with-darwen",
+      "url": "https://ukcouncils.co.uk/councils/blackburn-with-darwen/"
+    },
+    {
+      "gss": null,
+      "slug": "blackpool",
+      "url": "https://ukcouncils.co.uk/councils/blackpool/"
+    },
+    {
+      "gss": null,
+      "slug": "bolsover",
+      "url": "https://ukcouncils.co.uk/councils/bolsover/"
+    },
+    {
+      "gss": null,
+      "slug": "bolton",
+      "url": "https://ukcouncils.co.uk/councils/bolton/"
+    },
+    {
+      "gss": null,
+      "slug": "boston",
+      "url": "https://ukcouncils.co.uk/councils/boston/"
+    },
+    {
+      "gss": null,
+      "slug": "bournemouth-christchurch-and-poole",
+      "url": "https://ukcouncils.co.uk/councils/bournemouth-christchurch-and-poole/"
+    },
+    {
+      "gss": null,
+      "slug": "bracknell-forest",
+      "url": "https://ukcouncils.co.uk/councils/bracknell-forest/"
+    },
+    {
+      "gss": null,
+      "slug": "bradford",
+      "url": "https://ukcouncils.co.uk/councils/bradford/"
+    },
+    {
+      "gss": null,
+      "slug": "braintree",
+      "url": "https://ukcouncils.co.uk/councils/braintree/"
+    },
+    {
+      "gss": null,
+      "slug": "breckland",
+      "url": "https://ukcouncils.co.uk/councils/breckland/"
+    },
+    {
+      "gss": null,
+      "slug": "brent",
+      "url": "https://ukcouncils.co.uk/councils/brent/"
+    },
+    {
+      "gss": null,
+      "slug": "brentwood",
+      "url": "https://ukcouncils.co.uk/councils/brentwood/"
+    },
+    {
+      "gss": null,
+      "slug": "brighton-and-hove",
+      "url": "https://ukcouncils.co.uk/councils/brighton-and-hove/"
+    },
+    {
+      "gss": null,
+      "slug": "bristol-city-of",
+      "url": "https://ukcouncils.co.uk/councils/bristol-city-of/"
+    },
+    {
+      "gss": null,
+      "slug": "broadland",
+      "url": "https://ukcouncils.co.uk/councils/broadland/"
+    },
+    {
+      "gss": null,
+      "slug": "bromley",
+      "url": "https://ukcouncils.co.uk/councils/bromley/"
+    },
+    {
+      "gss": null,
+      "slug": "bromsgrove",
+      "url": "https://ukcouncils.co.uk/councils/bromsgrove/"
+    },
+    {
+      "gss": null,
+      "slug": "broxbourne",
+      "url": "https://ukcouncils.co.uk/councils/broxbourne/"
+    },
+    {
+      "gss": null,
+      "slug": "broxtowe",
+      "url": "https://ukcouncils.co.uk/councils/broxtowe/"
+    },
+    {
+      "gss": null,
+      "slug": "buckinghamshire",
+      "url": "https://ukcouncils.co.uk/councils/buckinghamshire/"
+    },
+    {
+      "gss": null,
+      "slug": "burnley",
+      "url": "https://ukcouncils.co.uk/councils/burnley/"
+    },
+    {
+      "gss": null,
+      "slug": "bury",
+      "url": "https://ukcouncils.co.uk/councils/bury/"
+    },
+    {
+      "gss": null,
+      "slug": "calderdale",
+      "url": "https://ukcouncils.co.uk/councils/calderdale/"
+    },
+    {
+      "gss": null,
+      "slug": "cambridge",
+      "url": "https://ukcouncils.co.uk/councils/cambridge/"
+    },
+    {
+      "gss": null,
+      "slug": "camden",
+      "url": "https://ukcouncils.co.uk/councils/camden/"
+    },
+    {
+      "gss": null,
+      "slug": "cannock-chase",
+      "url": "https://ukcouncils.co.uk/councils/cannock-chase/"
+    },
+    {
+      "gss": null,
+      "slug": "canterbury",
+      "url": "https://ukcouncils.co.uk/councils/canterbury/"
+    },
+    {
+      "gss": null,
+      "slug": "castle-point",
+      "url": "https://ukcouncils.co.uk/councils/castle-point/"
+    },
+    {
+      "gss": null,
+      "slug": "central-bedfordshire",
+      "url": "https://ukcouncils.co.uk/councils/central-bedfordshire/"
+    },
+    {
+      "gss": null,
+      "slug": "charnwood",
+      "url": "https://ukcouncils.co.uk/councils/charnwood/"
+    },
+    {
+      "gss": null,
+      "slug": "chelmsford",
+      "url": "https://ukcouncils.co.uk/councils/chelmsford/"
+    },
+    {
+      "gss": null,
+      "slug": "cheltenham",
+      "url": "https://ukcouncils.co.uk/councils/cheltenham/"
+    },
+    {
+      "gss": null,
+      "slug": "cherwell",
+      "url": "https://ukcouncils.co.uk/councils/cherwell/"
+    },
+    {
+      "gss": null,
+      "slug": "cheshire-east",
+      "url": "https://ukcouncils.co.uk/councils/cheshire-east/"
+    },
+    {
+      "gss": null,
+      "slug": "cheshire-west-and-chester",
+      "url": "https://ukcouncils.co.uk/councils/cheshire-west-and-chester/"
+    },
+    {
+      "gss": null,
+      "slug": "chesterfield",
+      "url": "https://ukcouncils.co.uk/councils/chesterfield/"
+    },
+    {
+      "gss": null,
+      "slug": "chichester",
+      "url": "https://ukcouncils.co.uk/councils/chichester/"
+    },
+    {
+      "gss": null,
+      "slug": "chorley",
+      "url": "https://ukcouncils.co.uk/councils/chorley/"
+    },
+    {
+      "gss": null,
+      "slug": "city-of-london",
+      "url": "https://ukcouncils.co.uk/councils/city-of-london/"
+    },
+    {
+      "gss": null,
+      "slug": "colchester",
+      "url": "https://ukcouncils.co.uk/councils/colchester/"
+    },
+    {
+      "gss": null,
+      "slug": "cornwall",
+      "url": "https://ukcouncils.co.uk/councils/cornwall/"
+    },
+    {
+      "gss": null,
+      "slug": "cotswold",
+      "url": "https://ukcouncils.co.uk/councils/cotswold/"
+    },
+    {
+      "gss": null,
+      "slug": "county-durham",
+      "url": "https://ukcouncils.co.uk/councils/county-durham/"
+    },
+    {
+      "gss": null,
+      "slug": "coventry",
+      "url": "https://ukcouncils.co.uk/councils/coventry/"
+    },
+    {
+      "gss": null,
+      "slug": "crawley",
+      "url": "https://ukcouncils.co.uk/councils/crawley/"
+    },
+    {
+      "gss": null,
+      "slug": "croydon",
+      "url": "https://ukcouncils.co.uk/councils/croydon/"
+    },
+    {
+      "gss": null,
+      "slug": "cumberland",
+      "url": "https://ukcouncils.co.uk/councils/cumberland/"
+    },
+    {
+      "gss": null,
+      "slug": "dacorum",
+      "url": "https://ukcouncils.co.uk/councils/dacorum/"
+    },
+    {
+      "gss": null,
+      "slug": "darlington",
+      "url": "https://ukcouncils.co.uk/councils/darlington/"
+    },
+    {
+      "gss": null,
+      "slug": "dartford",
+      "url": "https://ukcouncils.co.uk/councils/dartford/"
+    },
+    {
+      "gss": null,
+      "slug": "derby",
+      "url": "https://ukcouncils.co.uk/councils/derby/"
+    },
+    {
+      "gss": null,
+      "slug": "derbyshire-dales",
+      "url": "https://ukcouncils.co.uk/councils/derbyshire-dales/"
+    },
+    {
+      "gss": null,
+      "slug": "doncaster",
+      "url": "https://ukcouncils.co.uk/councils/doncaster/"
+    },
+    {
+      "gss": null,
+      "slug": "dorset",
+      "url": "https://ukcouncils.co.uk/councils/dorset/"
+    },
+    {
+      "gss": null,
+      "slug": "dover",
+      "url": "https://ukcouncils.co.uk/councils/dover/"
+    },
+    {
+      "gss": null,
+      "slug": "dudley",
+      "url": "https://ukcouncils.co.uk/councils/dudley/"
+    },
+    {
+      "gss": null,
+      "slug": "ealing",
+      "url": "https://ukcouncils.co.uk/councils/ealing/"
+    },
+    {
+      "gss": null,
+      "slug": "east-cambridgeshire",
+      "url": "https://ukcouncils.co.uk/councils/east-cambridgeshire/"
+    },
+    {
+      "gss": null,
+      "slug": "east-devon",
+      "url": "https://ukcouncils.co.uk/councils/east-devon/"
+    },
+    {
+      "gss": null,
+      "slug": "east-hampshire",
+      "url": "https://ukcouncils.co.uk/councils/east-hampshire/"
+    },
+    {
+      "gss": null,
+      "slug": "east-hertfordshire",
+      "url": "https://ukcouncils.co.uk/councils/east-hertfordshire/"
+    },
+    {
+      "gss": null,
+      "slug": "east-lindsey",
+      "url": "https://ukcouncils.co.uk/councils/east-lindsey/"
+    },
+    {
+      "gss": null,
+      "slug": "east-riding-of-yorkshire",
+      "url": "https://ukcouncils.co.uk/councils/east-riding-of-yorkshire/"
+    },
+    {
+      "gss": null,
+      "slug": "east-staffordshire",
+      "url": "https://ukcouncils.co.uk/councils/east-staffordshire/"
+    },
+    {
+      "gss": null,
+      "slug": "east-suffolk",
+      "url": "https://ukcouncils.co.uk/councils/east-suffolk/"
+    },
+    {
+      "gss": null,
+      "slug": "eastbourne",
+      "url": "https://ukcouncils.co.uk/councils/eastbourne/"
+    },
+    {
+      "gss": null,
+      "slug": "eastleigh",
+      "url": "https://ukcouncils.co.uk/councils/eastleigh/"
+    },
+    {
+      "gss": null,
+      "slug": "elmbridge",
+      "url": "https://ukcouncils.co.uk/councils/elmbridge/"
+    },
+    {
+      "gss": null,
+      "slug": "enfield",
+      "url": "https://ukcouncils.co.uk/councils/enfield/"
+    },
+    {
+      "gss": null,
+      "slug": "epping-forest",
+      "url": "https://ukcouncils.co.uk/councils/epping-forest/"
+    },
+    {
+      "gss": null,
+      "slug": "epsom-and-ewell",
+      "url": "https://ukcouncils.co.uk/councils/epsom-and-ewell/"
+    },
+    {
+      "gss": null,
+      "slug": "erewash",
+      "url": "https://ukcouncils.co.uk/councils/erewash/"
+    },
+    {
+      "gss": null,
+      "slug": "exeter",
+      "url": "https://ukcouncils.co.uk/councils/exeter/"
+    },
+    {
+      "gss": null,
+      "slug": "fareham",
+      "url": "https://ukcouncils.co.uk/councils/fareham/"
+    },
+    {
+      "gss": null,
+      "slug": "fenland",
+      "url": "https://ukcouncils.co.uk/councils/fenland/"
+    },
+    {
+      "gss": null,
+      "slug": "forest-of-dean",
+      "url": "https://ukcouncils.co.uk/councils/forest-of-dean/"
+    },
+    {
+      "gss": null,
+      "slug": "fylde",
+      "url": "https://ukcouncils.co.uk/councils/fylde/"
+    },
+    {
+      "gss": null,
+      "slug": "gateshead",
+      "url": "https://ukcouncils.co.uk/councils/gateshead/"
+    },
+    {
+      "gss": null,
+      "slug": "gedling",
+      "url": "https://ukcouncils.co.uk/councils/gedling/"
+    },
+    {
+      "gss": null,
+      "slug": "gloucester",
+      "url": "https://ukcouncils.co.uk/councils/gloucester/"
+    },
+    {
+      "gss": null,
+      "slug": "gosport",
+      "url": "https://ukcouncils.co.uk/councils/gosport/"
+    },
+    {
+      "gss": null,
+      "slug": "gravesham",
+      "url": "https://ukcouncils.co.uk/councils/gravesham/"
+    },
+    {
+      "gss": null,
+      "slug": "great-yarmouth",
+      "url": "https://ukcouncils.co.uk/councils/great-yarmouth/"
+    },
+    {
+      "gss": null,
+      "slug": "greenwich",
+      "url": "https://ukcouncils.co.uk/councils/greenwich/"
+    },
+    {
+      "gss": null,
+      "slug": "guildford",
+      "url": "https://ukcouncils.co.uk/councils/guildford/"
+    },
+    {
+      "gss": null,
+      "slug": "hackney",
+      "url": "https://ukcouncils.co.uk/councils/hackney/"
+    },
+    {
+      "gss": null,
+      "slug": "halton",
+      "url": "https://ukcouncils.co.uk/councils/halton/"
+    },
+    {
+      "gss": null,
+      "slug": "hammersmith-and-fulham",
+      "url": "https://ukcouncils.co.uk/councils/hammersmith-and-fulham/"
+    },
+    {
+      "gss": null,
+      "slug": "harborough",
+      "url": "https://ukcouncils.co.uk/councils/harborough/"
+    },
+    {
+      "gss": null,
+      "slug": "haringey",
+      "url": "https://ukcouncils.co.uk/councils/haringey/"
+    },
+    {
+      "gss": null,
+      "slug": "harlow",
+      "url": "https://ukcouncils.co.uk/councils/harlow/"
+    },
+    {
+      "gss": null,
+      "slug": "harrow",
+      "url": "https://ukcouncils.co.uk/councils/harrow/"
+    },
+    {
+      "gss": null,
+      "slug": "hart",
+      "url": "https://ukcouncils.co.uk/councils/hart/"
+    },
+    {
+      "gss": null,
+      "slug": "hartlepool",
+      "url": "https://ukcouncils.co.uk/councils/hartlepool/"
+    },
+    {
+      "gss": null,
+      "slug": "hastings",
+      "url": "https://ukcouncils.co.uk/councils/hastings/"
+    },
+    {
+      "gss": null,
+      "slug": "havant",
+      "url": "https://ukcouncils.co.uk/councils/havant/"
+    },
+    {
+      "gss": null,
+      "slug": "havering",
+      "url": "https://ukcouncils.co.uk/councils/havering/"
+    },
+    {
+      "gss": null,
+      "slug": "herefordshire-county-of",
+      "url": "https://ukcouncils.co.uk/councils/herefordshire-county-of/"
+    },
+    {
+      "gss": null,
+      "slug": "hertsmere",
+      "url": "https://ukcouncils.co.uk/councils/hertsmere/"
+    },
+    {
+      "gss": null,
+      "slug": "high-peak",
+      "url": "https://ukcouncils.co.uk/councils/high-peak/"
+    },
+    {
+      "gss": null,
+      "slug": "hillingdon",
+      "url": "https://ukcouncils.co.uk/councils/hillingdon/"
+    },
+    {
+      "gss": null,
+      "slug": "hinckley-and-bosworth",
+      "url": "https://ukcouncils.co.uk/councils/hinckley-and-bosworth/"
+    },
+    {
+      "gss": null,
+      "slug": "horsham",
+      "url": "https://ukcouncils.co.uk/councils/horsham/"
+    },
+    {
+      "gss": null,
+      "slug": "hounslow",
+      "url": "https://ukcouncils.co.uk/councils/hounslow/"
+    },
+    {
+      "gss": null,
+      "slug": "huntingdonshire",
+      "url": "https://ukcouncils.co.uk/councils/huntingdonshire/"
+    },
+    {
+      "gss": null,
+      "slug": "hyndburn",
+      "url": "https://ukcouncils.co.uk/councils/hyndburn/"
+    },
+    {
+      "gss": null,
+      "slug": "ipswich",
+      "url": "https://ukcouncils.co.uk/councils/ipswich/"
+    },
+    {
+      "gss": null,
+      "slug": "isle-of-wight",
+      "url": "https://ukcouncils.co.uk/councils/isle-of-wight/"
+    },
+    {
+      "gss": null,
+      "slug": "isles-of-scilly",
+      "url": "https://ukcouncils.co.uk/councils/isles-of-scilly/"
+    },
+    {
+      "gss": null,
+      "slug": "islington",
+      "url": "https://ukcouncils.co.uk/councils/islington/"
+    },
+    {
+      "gss": null,
+      "slug": "kensington-and-chelsea",
+      "url": "https://ukcouncils.co.uk/councils/kensington-and-chelsea/"
+    },
+    {
+      "gss": null,
+      "slug": "king-s-lynn-and-west-norfolk",
+      "url": "https://ukcouncils.co.uk/councils/king-s-lynn-and-west-norfolk/"
+    },
+    {
+      "gss": null,
+      "slug": "kingston-upon-hull-city-of",
+      "url": "https://ukcouncils.co.uk/councils/kingston-upon-hull-city-of/"
+    },
+    {
+      "gss": null,
+      "slug": "kingston-upon-thames",
+      "url": "https://ukcouncils.co.uk/councils/kingston-upon-thames/"
+    },
+    {
+      "gss": null,
+      "slug": "kirklees",
+      "url": "https://ukcouncils.co.uk/councils/kirklees/"
+    },
+    {
+      "gss": null,
+      "slug": "knowsley",
+      "url": "https://ukcouncils.co.uk/councils/knowsley/"
+    },
+    {
+      "gss": null,
+      "slug": "lambeth",
+      "url": "https://ukcouncils.co.uk/councils/lambeth/"
+    },
+    {
+      "gss": null,
+      "slug": "lancaster",
+      "url": "https://ukcouncils.co.uk/councils/lancaster/"
+    },
+    {
+      "gss": null,
+      "slug": "leeds",
+      "url": "https://ukcouncils.co.uk/councils/leeds/"
+    },
+    {
+      "gss": null,
+      "slug": "leicester",
+      "url": "https://ukcouncils.co.uk/councils/leicester/"
+    },
+    {
+      "gss": null,
+      "slug": "lewes",
+      "url": "https://ukcouncils.co.uk/councils/lewes/"
+    },
+    {
+      "gss": null,
+      "slug": "lewisham",
+      "url": "https://ukcouncils.co.uk/councils/lewisham/"
+    },
+    {
+      "gss": null,
+      "slug": "lichfield",
+      "url": "https://ukcouncils.co.uk/councils/lichfield/"
+    },
+    {
+      "gss": null,
+      "slug": "lincoln",
+      "url": "https://ukcouncils.co.uk/councils/lincoln/"
+    },
+    {
+      "gss": null,
+      "slug": "liverpool",
+      "url": "https://ukcouncils.co.uk/councils/liverpool/"
+    },
+    {
+      "gss": null,
+      "slug": "luton",
+      "url": "https://ukcouncils.co.uk/councils/luton/"
+    },
+    {
+      "gss": null,
+      "slug": "maidstone",
+      "url": "https://ukcouncils.co.uk/councils/maidstone/"
+    },
+    {
+      "gss": null,
+      "slug": "maldon",
+      "url": "https://ukcouncils.co.uk/councils/maldon/"
+    },
+    {
+      "gss": null,
+      "slug": "malvern-hills",
+      "url": "https://ukcouncils.co.uk/councils/malvern-hills/"
+    },
+    {
+      "gss": null,
+      "slug": "manchester",
+      "url": "https://ukcouncils.co.uk/councils/manchester/"
+    },
+    {
+      "gss": null,
+      "slug": "mansfield",
+      "url": "https://ukcouncils.co.uk/councils/mansfield/"
+    },
+    {
+      "gss": null,
+      "slug": "medway",
+      "url": "https://ukcouncils.co.uk/councils/medway/"
+    },
+    {
+      "gss": null,
+      "slug": "melton",
+      "url": "https://ukcouncils.co.uk/councils/melton/"
+    },
+    {
+      "gss": null,
+      "slug": "merton",
+      "url": "https://ukcouncils.co.uk/councils/merton/"
+    },
+    {
+      "gss": null,
+      "slug": "mid-devon",
+      "url": "https://ukcouncils.co.uk/councils/mid-devon/"
+    },
+    {
+      "gss": null,
+      "slug": "mid-suffolk",
+      "url": "https://ukcouncils.co.uk/councils/mid-suffolk/"
+    },
+    {
+      "gss": null,
+      "slug": "mid-sussex",
+      "url": "https://ukcouncils.co.uk/councils/mid-sussex/"
+    },
+    {
+      "gss": null,
+      "slug": "middlesbrough",
+      "url": "https://ukcouncils.co.uk/councils/middlesbrough/"
+    },
+    {
+      "gss": null,
+      "slug": "milton-keynes",
+      "url": "https://ukcouncils.co.uk/councils/milton-keynes/"
+    },
+    {
+      "gss": null,
+      "slug": "mole-valley",
+      "url": "https://ukcouncils.co.uk/councils/mole-valley/"
+    },
+    {
+      "gss": null,
+      "slug": "new-forest",
+      "url": "https://ukcouncils.co.uk/councils/new-forest/"
+    },
+    {
+      "gss": null,
+      "slug": "newark-and-sherwood",
+      "url": "https://ukcouncils.co.uk/councils/newark-and-sherwood/"
+    },
+    {
+      "gss": null,
+      "slug": "newcastle-under-lyme",
+      "url": "https://ukcouncils.co.uk/councils/newcastle-under-lyme/"
+    },
+    {
+      "gss": null,
+      "slug": "newcastle-upon-tyne",
+      "url": "https://ukcouncils.co.uk/councils/newcastle-upon-tyne/"
+    },
+    {
+      "gss": null,
+      "slug": "newham",
+      "url": "https://ukcouncils.co.uk/councils/newham/"
+    },
+    {
+      "gss": null,
+      "slug": "north-devon",
+      "url": "https://ukcouncils.co.uk/councils/north-devon/"
+    },
+    {
+      "gss": null,
+      "slug": "north-east-derbyshire",
+      "url": "https://ukcouncils.co.uk/councils/north-east-derbyshire/"
+    },
+    {
+      "gss": null,
+      "slug": "north-east-lincolnshire",
+      "url": "https://ukcouncils.co.uk/councils/north-east-lincolnshire/"
+    },
+    {
+      "gss": null,
+      "slug": "north-hertfordshire",
+      "url": "https://ukcouncils.co.uk/councils/north-hertfordshire/"
+    },
+    {
+      "gss": null,
+      "slug": "north-kesteven",
+      "url": "https://ukcouncils.co.uk/councils/north-kesteven/"
+    },
+    {
+      "gss": null,
+      "slug": "north-lincolnshire",
+      "url": "https://ukcouncils.co.uk/councils/north-lincolnshire/"
+    },
+    {
+      "gss": null,
+      "slug": "north-norfolk",
+      "url": "https://ukcouncils.co.uk/councils/north-norfolk/"
+    },
+    {
+      "gss": null,
+      "slug": "north-northamptonshire",
+      "url": "https://ukcouncils.co.uk/councils/north-northamptonshire/"
+    },
+    {
+      "gss": null,
+      "slug": "north-somerset",
+      "url": "https://ukcouncils.co.uk/councils/north-somerset/"
+    },
+    {
+      "gss": null,
+      "slug": "north-tyneside",
+      "url": "https://ukcouncils.co.uk/councils/north-tyneside/"
+    },
+    {
+      "gss": null,
+      "slug": "north-warwickshire",
+      "url": "https://ukcouncils.co.uk/councils/north-warwickshire/"
+    },
+    {
+      "gss": null,
+      "slug": "north-west-leicestershire",
+      "url": "https://ukcouncils.co.uk/councils/north-west-leicestershire/"
+    },
+    {
+      "gss": null,
+      "slug": "north-yorkshire",
+      "url": "https://ukcouncils.co.uk/councils/north-yorkshire/"
+    },
+    {
+      "gss": null,
+      "slug": "northumberland",
+      "url": "https://ukcouncils.co.uk/councils/northumberland/"
+    },
+    {
+      "gss": null,
+      "slug": "norwich",
+      "url": "https://ukcouncils.co.uk/councils/norwich/"
+    },
+    {
+      "gss": null,
+      "slug": "nottingham",
+      "url": "https://ukcouncils.co.uk/councils/nottingham/"
+    },
+    {
+      "gss": null,
+      "slug": "nuneaton-and-bedworth",
+      "url": "https://ukcouncils.co.uk/councils/nuneaton-and-bedworth/"
+    },
+    {
+      "gss": null,
+      "slug": "oadby-and-wigston",
+      "url": "https://ukcouncils.co.uk/councils/oadby-and-wigston/"
+    },
+    {
+      "gss": null,
+      "slug": "oldham",
+      "url": "https://ukcouncils.co.uk/councils/oldham/"
+    },
+    {
+      "gss": null,
+      "slug": "oxford",
+      "url": "https://ukcouncils.co.uk/councils/oxford/"
+    },
+    {
+      "gss": null,
+      "slug": "pendle",
+      "url": "https://ukcouncils.co.uk/councils/pendle/"
+    },
+    {
+      "gss": null,
+      "slug": "peterborough",
+      "url": "https://ukcouncils.co.uk/councils/peterborough/"
+    },
+    {
+      "gss": null,
+      "slug": "plymouth",
+      "url": "https://ukcouncils.co.uk/councils/plymouth/"
+    },
+    {
+      "gss": null,
+      "slug": "portsmouth",
+      "url": "https://ukcouncils.co.uk/councils/portsmouth/"
+    },
+    {
+      "gss": null,
+      "slug": "preston",
+      "url": "https://ukcouncils.co.uk/councils/preston/"
+    },
+    {
+      "gss": null,
+      "slug": "reading",
+      "url": "https://ukcouncils.co.uk/councils/reading/"
+    },
+    {
+      "gss": null,
+      "slug": "redbridge",
+      "url": "https://ukcouncils.co.uk/councils/redbridge/"
+    },
+    {
+      "gss": null,
+      "slug": "redcar-and-cleveland",
+      "url": "https://ukcouncils.co.uk/councils/redcar-and-cleveland/"
+    },
+    {
+      "gss": null,
+      "slug": "redditch",
+      "url": "https://ukcouncils.co.uk/councils/redditch/"
+    },
+    {
+      "gss": null,
+      "slug": "reigate-and-banstead",
+      "url": "https://ukcouncils.co.uk/councils/reigate-and-banstead/"
+    },
+    {
+      "gss": null,
+      "slug": "ribble-valley",
+      "url": "https://ukcouncils.co.uk/councils/ribble-valley/"
+    },
+    {
+      "gss": null,
+      "slug": "richmond-upon-thames",
+      "url": "https://ukcouncils.co.uk/councils/richmond-upon-thames/"
+    },
+    {
+      "gss": null,
+      "slug": "rochdale",
+      "url": "https://ukcouncils.co.uk/councils/rochdale/"
+    },
+    {
+      "gss": null,
+      "slug": "rochford",
+      "url": "https://ukcouncils.co.uk/councils/rochford/"
+    },
+    {
+      "gss": null,
+      "slug": "rossendale",
+      "url": "https://ukcouncils.co.uk/councils/rossendale/"
+    },
+    {
+      "gss": null,
+      "slug": "rother",
+      "url": "https://ukcouncils.co.uk/councils/rother/"
+    },
+    {
+      "gss": null,
+      "slug": "rotherham",
+      "url": "https://ukcouncils.co.uk/councils/rotherham/"
+    },
+    {
+      "gss": null,
+      "slug": "rugby",
+      "url": "https://ukcouncils.co.uk/councils/rugby/"
+    },
+    {
+      "gss": null,
+      "slug": "runnymede",
+      "url": "https://ukcouncils.co.uk/councils/runnymede/"
+    },
+    {
+      "gss": null,
+      "slug": "rushcliffe",
+      "url": "https://ukcouncils.co.uk/councils/rushcliffe/"
+    },
+    {
+      "gss": null,
+      "slug": "rushmoor",
+      "url": "https://ukcouncils.co.uk/councils/rushmoor/"
+    },
+    {
+      "gss": null,
+      "slug": "rutland",
+      "url": "https://ukcouncils.co.uk/councils/rutland/"
+    },
+    {
+      "gss": null,
+      "slug": "salford",
+      "url": "https://ukcouncils.co.uk/councils/salford/"
+    },
+    {
+      "gss": null,
+      "slug": "sandwell",
+      "url": "https://ukcouncils.co.uk/councils/sandwell/"
+    },
+    {
+      "gss": null,
+      "slug": "sefton",
+      "url": "https://ukcouncils.co.uk/councils/sefton/"
+    },
+    {
+      "gss": null,
+      "slug": "sevenoaks",
+      "url": "https://ukcouncils.co.uk/councils/sevenoaks/"
+    },
+    {
+      "gss": null,
+      "slug": "sheffield",
+      "url": "https://ukcouncils.co.uk/councils/sheffield/"
+    },
+    {
+      "gss": null,
+      "slug": "shepway",
+      "url": "https://ukcouncils.co.uk/councils/shepway/"
+    },
+    {
+      "gss": null,
+      "slug": "shropshire",
+      "url": "https://ukcouncils.co.uk/councils/shropshire/"
+    },
+    {
+      "gss": null,
+      "slug": "slough",
+      "url": "https://ukcouncils.co.uk/councils/slough/"
+    },
+    {
+      "gss": null,
+      "slug": "solihull",
+      "url": "https://ukcouncils.co.uk/councils/solihull/"
+    },
+    {
+      "gss": null,
+      "slug": "somerset",
+      "url": "https://ukcouncils.co.uk/councils/somerset/"
+    },
+    {
+      "gss": null,
+      "slug": "south-cambridgeshire",
+      "url": "https://ukcouncils.co.uk/councils/south-cambridgeshire/"
+    },
+    {
+      "gss": null,
+      "slug": "south-derbyshire",
+      "url": "https://ukcouncils.co.uk/councils/south-derbyshire/"
+    },
+    {
+      "gss": null,
+      "slug": "south-gloucestershire",
+      "url": "https://ukcouncils.co.uk/councils/south-gloucestershire/"
+    },
+    {
+      "gss": null,
+      "slug": "south-hams",
+      "url": "https://ukcouncils.co.uk/councils/south-hams/"
+    },
+    {
+      "gss": null,
+      "slug": "south-holland",
+      "url": "https://ukcouncils.co.uk/councils/south-holland/"
+    },
+    {
+      "gss": null,
+      "slug": "south-kesteven",
+      "url": "https://ukcouncils.co.uk/councils/south-kesteven/"
+    },
+    {
+      "gss": null,
+      "slug": "south-norfolk",
+      "url": "https://ukcouncils.co.uk/councils/south-norfolk/"
+    },
+    {
+      "gss": null,
+      "slug": "south-oxfordshire",
+      "url": "https://ukcouncils.co.uk/councils/south-oxfordshire/"
+    },
+    {
+      "gss": null,
+      "slug": "south-ribble",
+      "url": "https://ukcouncils.co.uk/councils/south-ribble/"
+    },
+    {
+      "gss": null,
+      "slug": "south-staffordshire",
+      "url": "https://ukcouncils.co.uk/councils/south-staffordshire/"
+    },
+    {
+      "gss": null,
+      "slug": "south-tyneside",
+      "url": "https://ukcouncils.co.uk/councils/south-tyneside/"
+    },
+    {
+      "gss": null,
+      "slug": "southampton",
+      "url": "https://ukcouncils.co.uk/councils/southampton/"
+    },
+    {
+      "gss": null,
+      "slug": "southend-on-sea",
+      "url": "https://ukcouncils.co.uk/councils/southend-on-sea/"
+    },
+    {
+      "gss": null,
+      "slug": "southwark",
+      "url": "https://ukcouncils.co.uk/councils/southwark/"
+    },
+    {
+      "gss": null,
+      "slug": "spelthorne",
+      "url": "https://ukcouncils.co.uk/councils/spelthorne/"
+    },
+    {
+      "gss": null,
+      "slug": "st-albans",
+      "url": "https://ukcouncils.co.uk/councils/st-albans/"
+    },
+    {
+      "gss": null,
+      "slug": "st-helens",
+      "url": "https://ukcouncils.co.uk/councils/st-helens/"
+    },
+    {
+      "gss": null,
+      "slug": "stafford",
+      "url": "https://ukcouncils.co.uk/councils/stafford/"
+    },
+    {
+      "gss": null,
+      "slug": "staffordshire-moorlands",
+      "url": "https://ukcouncils.co.uk/councils/staffordshire-moorlands/"
+    },
+    {
+      "gss": null,
+      "slug": "stevenage",
+      "url": "https://ukcouncils.co.uk/councils/stevenage/"
+    },
+    {
+      "gss": null,
+      "slug": "stockport",
+      "url": "https://ukcouncils.co.uk/councils/stockport/"
+    },
+    {
+      "gss": null,
+      "slug": "stockton-on-tees",
+      "url": "https://ukcouncils.co.uk/councils/stockton-on-tees/"
+    },
+    {
+      "gss": null,
+      "slug": "stoke-on-trent",
+      "url": "https://ukcouncils.co.uk/councils/stoke-on-trent/"
+    },
+    {
+      "gss": null,
+      "slug": "stratford-on-avon",
+      "url": "https://ukcouncils.co.uk/councils/stratford-on-avon/"
+    },
+    {
+      "gss": null,
+      "slug": "stroud",
+      "url": "https://ukcouncils.co.uk/councils/stroud/"
+    },
+    {
+      "gss": null,
+      "slug": "sunderland",
+      "url": "https://ukcouncils.co.uk/councils/sunderland/"
+    },
+    {
+      "gss": null,
+      "slug": "surrey-heath",
+      "url": "https://ukcouncils.co.uk/councils/surrey-heath/"
+    },
+    {
+      "gss": null,
+      "slug": "sutton",
+      "url": "https://ukcouncils.co.uk/councils/sutton/"
+    },
+    {
+      "gss": null,
+      "slug": "swale",
+      "url": "https://ukcouncils.co.uk/councils/swale/"
+    },
+    {
+      "gss": null,
+      "slug": "swindon",
+      "url": "https://ukcouncils.co.uk/councils/swindon/"
+    },
+    {
+      "gss": null,
+      "slug": "tameside",
+      "url": "https://ukcouncils.co.uk/councils/tameside/"
+    },
+    {
+      "gss": null,
+      "slug": "tamworth",
+      "url": "https://ukcouncils.co.uk/councils/tamworth/"
+    },
+    {
+      "gss": null,
+      "slug": "tandridge",
+      "url": "https://ukcouncils.co.uk/councils/tandridge/"
+    },
+    {
+      "gss": null,
+      "slug": "teignbridge",
+      "url": "https://ukcouncils.co.uk/councils/teignbridge/"
+    },
+    {
+      "gss": null,
+      "slug": "telford-and-wrekin",
+      "url": "https://ukcouncils.co.uk/councils/telford-and-wrekin/"
+    },
+    {
+      "gss": null,
+      "slug": "tendring",
+      "url": "https://ukcouncils.co.uk/councils/tendring/"
+    },
+    {
+      "gss": null,
+      "slug": "test-valley",
+      "url": "https://ukcouncils.co.uk/councils/test-valley/"
+    },
+    {
+      "gss": null,
+      "slug": "tewkesbury",
+      "url": "https://ukcouncils.co.uk/councils/tewkesbury/"
+    },
+    {
+      "gss": null,
+      "slug": "thanet",
+      "url": "https://ukcouncils.co.uk/councils/thanet/"
+    },
+    {
+      "gss": null,
+      "slug": "three-rivers",
+      "url": "https://ukcouncils.co.uk/councils/three-rivers/"
+    },
+    {
+      "gss": null,
+      "slug": "thurrock",
+      "url": "https://ukcouncils.co.uk/councils/thurrock/"
+    },
+    {
+      "gss": null,
+      "slug": "tonbridge-and-malling",
+      "url": "https://ukcouncils.co.uk/councils/tonbridge-and-malling/"
+    },
+    {
+      "gss": null,
+      "slug": "torbay",
+      "url": "https://ukcouncils.co.uk/councils/torbay/"
+    },
+    {
+      "gss": null,
+      "slug": "torridge",
+      "url": "https://ukcouncils.co.uk/councils/torridge/"
+    },
+    {
+      "gss": null,
+      "slug": "tower-hamlets",
+      "url": "https://ukcouncils.co.uk/councils/tower-hamlets/"
+    },
+    {
+      "gss": null,
+      "slug": "trafford",
+      "url": "https://ukcouncils.co.uk/councils/trafford/"
+    },
+    {
+      "gss": null,
+      "slug": "tunbridge-wells",
+      "url": "https://ukcouncils.co.uk/councils/tunbridge-wells/"
+    },
+    {
+      "gss": null,
+      "slug": "uttlesford",
+      "url": "https://ukcouncils.co.uk/councils/uttlesford/"
+    },
+    {
+      "gss": null,
+      "slug": "vale-of-white-horse",
+      "url": "https://ukcouncils.co.uk/councils/vale-of-white-horse/"
+    },
+    {
+      "gss": null,
+      "slug": "wakefield",
+      "url": "https://ukcouncils.co.uk/councils/wakefield/"
+    },
+    {
+      "gss": null,
+      "slug": "walsall",
+      "url": "https://ukcouncils.co.uk/councils/walsall/"
+    },
+    {
+      "gss": null,
+      "slug": "waltham-forest",
+      "url": "https://ukcouncils.co.uk/councils/waltham-forest/"
+    },
+    {
+      "gss": null,
+      "slug": "wandsworth",
+      "url": "https://ukcouncils.co.uk/councils/wandsworth/"
+    },
+    {
+      "gss": null,
+      "slug": "warrington",
+      "url": "https://ukcouncils.co.uk/councils/warrington/"
+    },
+    {
+      "gss": null,
+      "slug": "warwick",
+      "url": "https://ukcouncils.co.uk/councils/warwick/"
+    },
+    {
+      "gss": null,
+      "slug": "watford",
+      "url": "https://ukcouncils.co.uk/councils/watford/"
+    },
+    {
+      "gss": null,
+      "slug": "waverley",
+      "url": "https://ukcouncils.co.uk/councils/waverley/"
+    },
+    {
+      "gss": null,
+      "slug": "wealden",
+      "url": "https://ukcouncils.co.uk/councils/wealden/"
+    },
+    {
+      "gss": null,
+      "slug": "welwyn-hatfield",
+      "url": "https://ukcouncils.co.uk/councils/welwyn-hatfield/"
+    },
+    {
+      "gss": null,
+      "slug": "west-berkshire",
+      "url": "https://ukcouncils.co.uk/councils/west-berkshire/"
+    },
+    {
+      "gss": null,
+      "slug": "west-devon",
+      "url": "https://ukcouncils.co.uk/councils/west-devon/"
+    },
+    {
+      "gss": null,
+      "slug": "west-lancashire",
+      "url": "https://ukcouncils.co.uk/councils/west-lancashire/"
+    },
+    {
+      "gss": null,
+      "slug": "west-lindsey",
+      "url": "https://ukcouncils.co.uk/councils/west-lindsey/"
+    },
+    {
+      "gss": null,
+      "slug": "west-northamptonshire",
+      "url": "https://ukcouncils.co.uk/councils/west-northamptonshire/"
+    },
+    {
+      "gss": null,
+      "slug": "west-oxfordshire",
+      "url": "https://ukcouncils.co.uk/councils/west-oxfordshire/"
+    },
+    {
+      "gss": null,
+      "slug": "west-suffolk",
+      "url": "https://ukcouncils.co.uk/councils/west-suffolk/"
+    },
+    {
+      "gss": null,
+      "slug": "westminster",
+      "url": "https://ukcouncils.co.uk/councils/westminster/"
+    },
+    {
+      "gss": null,
+      "slug": "westmorland-and-furness",
+      "url": "https://ukcouncils.co.uk/councils/westmorland-and-furness/"
+    },
+    {
+      "gss": null,
+      "slug": "wigan",
+      "url": "https://ukcouncils.co.uk/councils/wigan/"
+    },
+    {
+      "gss": null,
+      "slug": "wiltshire",
+      "url": "https://ukcouncils.co.uk/councils/wiltshire/"
+    },
+    {
+      "gss": null,
+      "slug": "winchester",
+      "url": "https://ukcouncils.co.uk/councils/winchester/"
+    },
+    {
+      "gss": null,
+      "slug": "windsor-and-maidenhead",
+      "url": "https://ukcouncils.co.uk/councils/windsor-and-maidenhead/"
+    },
+    {
+      "gss": null,
+      "slug": "wirral",
+      "url": "https://ukcouncils.co.uk/councils/wirral/"
+    },
+    {
+      "gss": null,
+      "slug": "woking",
+      "url": "https://ukcouncils.co.uk/councils/woking/"
+    },
+    {
+      "gss": null,
+      "slug": "wokingham",
+      "url": "https://ukcouncils.co.uk/councils/wokingham/"
+    },
+    {
+      "gss": null,
+      "slug": "wolverhampton",
+      "url": "https://ukcouncils.co.uk/councils/wolverhampton/"
+    },
+    {
+      "gss": null,
+      "slug": "worcester",
+      "url": "https://ukcouncils.co.uk/councils/worcester/"
+    },
+    {
+      "gss": null,
+      "slug": "worthing",
+      "url": "https://ukcouncils.co.uk/councils/worthing/"
+    },
+    {
+      "gss": null,
+      "slug": "wychavon",
+      "url": "https://ukcouncils.co.uk/councils/wychavon/"
+    },
+    {
+      "gss": null,
+      "slug": "wyre-forest",
+      "url": "https://ukcouncils.co.uk/councils/wyre-forest/"
+    },
+    {
+      "gss": null,
+      "slug": "wyre",
+      "url": "https://ukcouncils.co.uk/councils/wyre/"
+    },
+    {
+      "gss": null,
+      "slug": "york",
+      "url": "https://ukcouncils.co.uk/councils/york/"
+    }
+  ],
+  "urls": [
+    "https://ukcouncils.co.uk/councils/adur/",
+    "https://ukcouncils.co.uk/councils/amber-valley/",
+    "https://ukcouncils.co.uk/councils/arun/",
+    "https://ukcouncils.co.uk/councils/ashfield/",
+    "https://ukcouncils.co.uk/councils/ashford/",
+    "https://ukcouncils.co.uk/councils/babergh/",
+    "https://ukcouncils.co.uk/councils/barking-and-dagenham/",
+    "https://ukcouncils.co.uk/councils/barnet/",
+    "https://ukcouncils.co.uk/councils/barnsley/",
+    "https://ukcouncils.co.uk/councils/basildon/",
+    "https://ukcouncils.co.uk/councils/basingstoke-and-deane/",
+    "https://ukcouncils.co.uk/councils/bassetlaw/",
+    "https://ukcouncils.co.uk/councils/bath-and-north-east-somerset/",
+    "https://ukcouncils.co.uk/councils/bedford/",
+    "https://ukcouncils.co.uk/councils/bexley/",
+    "https://ukcouncils.co.uk/councils/birmingham/",
+    "https://ukcouncils.co.uk/councils/blaby/",
+    "https://ukcouncils.co.uk/councils/blackburn-with-darwen/",
+    "https://ukcouncils.co.uk/councils/blackpool/",
+    "https://ukcouncils.co.uk/councils/bolsover/",
+    "https://ukcouncils.co.uk/councils/bolton/",
+    "https://ukcouncils.co.uk/councils/boston/",
+    "https://ukcouncils.co.uk/councils/bournemouth-christchurch-and-poole/",
+    "https://ukcouncils.co.uk/councils/bracknell-forest/",
+    "https://ukcouncils.co.uk/councils/bradford/",
+    "https://ukcouncils.co.uk/councils/braintree/",
+    "https://ukcouncils.co.uk/councils/breckland/",
+    "https://ukcouncils.co.uk/councils/brent/",
+    "https://ukcouncils.co.uk/councils/brentwood/",
+    "https://ukcouncils.co.uk/councils/brighton-and-hove/",
+    "https://ukcouncils.co.uk/councils/bristol-city-of/",
+    "https://ukcouncils.co.uk/councils/broadland/",
+    "https://ukcouncils.co.uk/councils/bromley/",
+    "https://ukcouncils.co.uk/councils/bromsgrove/",
+    "https://ukcouncils.co.uk/councils/broxbourne/",
+    "https://ukcouncils.co.uk/councils/broxtowe/",
+    "https://ukcouncils.co.uk/councils/buckinghamshire/",
+    "https://ukcouncils.co.uk/councils/burnley/",
+    "https://ukcouncils.co.uk/councils/bury/",
+    "https://ukcouncils.co.uk/councils/calderdale/",
+    "https://ukcouncils.co.uk/councils/cambridge/",
+    "https://ukcouncils.co.uk/councils/camden/",
+    "https://ukcouncils.co.uk/councils/cannock-chase/",
+    "https://ukcouncils.co.uk/councils/canterbury/",
+    "https://ukcouncils.co.uk/councils/castle-point/",
+    "https://ukcouncils.co.uk/councils/central-bedfordshire/",
+    "https://ukcouncils.co.uk/councils/charnwood/",
+    "https://ukcouncils.co.uk/councils/chelmsford/",
+    "https://ukcouncils.co.uk/councils/cheltenham/",
+    "https://ukcouncils.co.uk/councils/cherwell/",
+    "https://ukcouncils.co.uk/councils/cheshire-east/",
+    "https://ukcouncils.co.uk/councils/cheshire-west-and-chester/",
+    "https://ukcouncils.co.uk/councils/chesterfield/",
+    "https://ukcouncils.co.uk/councils/chichester/",
+    "https://ukcouncils.co.uk/councils/chorley/",
+    "https://ukcouncils.co.uk/councils/city-of-london/",
+    "https://ukcouncils.co.uk/councils/colchester/",
+    "https://ukcouncils.co.uk/councils/cornwall/",
+    "https://ukcouncils.co.uk/councils/cotswold/",
+    "https://ukcouncils.co.uk/councils/county-durham/",
+    "https://ukcouncils.co.uk/councils/coventry/",
+    "https://ukcouncils.co.uk/councils/crawley/",
+    "https://ukcouncils.co.uk/councils/croydon/",
+    "https://ukcouncils.co.uk/councils/cumberland/",
+    "https://ukcouncils.co.uk/councils/dacorum/",
+    "https://ukcouncils.co.uk/councils/darlington/",
+    "https://ukcouncils.co.uk/councils/dartford/",
+    "https://ukcouncils.co.uk/councils/derby/",
+    "https://ukcouncils.co.uk/councils/derbyshire-dales/",
+    "https://ukcouncils.co.uk/councils/doncaster/",
+    "https://ukcouncils.co.uk/councils/dorset/",
+    "https://ukcouncils.co.uk/councils/dover/",
+    "https://ukcouncils.co.uk/councils/dudley/",
+    "https://ukcouncils.co.uk/councils/ealing/",
+    "https://ukcouncils.co.uk/councils/east-cambridgeshire/",
+    "https://ukcouncils.co.uk/councils/east-devon/",
+    "https://ukcouncils.co.uk/councils/east-hampshire/",
+    "https://ukcouncils.co.uk/councils/east-hertfordshire/",
+    "https://ukcouncils.co.uk/councils/east-lindsey/",
+    "https://ukcouncils.co.uk/councils/east-riding-of-yorkshire/",
+    "https://ukcouncils.co.uk/councils/east-staffordshire/",
+    "https://ukcouncils.co.uk/councils/east-suffolk/",
+    "https://ukcouncils.co.uk/councils/eastbourne/",
+    "https://ukcouncils.co.uk/councils/eastleigh/",
+    "https://ukcouncils.co.uk/councils/elmbridge/",
+    "https://ukcouncils.co.uk/councils/enfield/",
+    "https://ukcouncils.co.uk/councils/epping-forest/",
+    "https://ukcouncils.co.uk/councils/epsom-and-ewell/",
+    "https://ukcouncils.co.uk/councils/erewash/",
+    "https://ukcouncils.co.uk/councils/exeter/",
+    "https://ukcouncils.co.uk/councils/fareham/",
+    "https://ukcouncils.co.uk/councils/fenland/",
+    "https://ukcouncils.co.uk/councils/forest-of-dean/",
+    "https://ukcouncils.co.uk/councils/fylde/",
+    "https://ukcouncils.co.uk/councils/gateshead/",
+    "https://ukcouncils.co.uk/councils/gedling/",
+    "https://ukcouncils.co.uk/councils/gloucester/",
+    "https://ukcouncils.co.uk/councils/gosport/",
+    "https://ukcouncils.co.uk/councils/gravesham/",
+    "https://ukcouncils.co.uk/councils/great-yarmouth/",
+    "https://ukcouncils.co.uk/councils/greenwich/",
+    "https://ukcouncils.co.uk/councils/guildford/",
+    "https://ukcouncils.co.uk/councils/hackney/",
+    "https://ukcouncils.co.uk/councils/halton/",
+    "https://ukcouncils.co.uk/councils/hammersmith-and-fulham/",
+    "https://ukcouncils.co.uk/councils/harborough/",
+    "https://ukcouncils.co.uk/councils/haringey/",
+    "https://ukcouncils.co.uk/councils/harlow/",
+    "https://ukcouncils.co.uk/councils/harrow/",
+    "https://ukcouncils.co.uk/councils/hart/",
+    "https://ukcouncils.co.uk/councils/hartlepool/",
+    "https://ukcouncils.co.uk/councils/hastings/",
+    "https://ukcouncils.co.uk/councils/havant/",
+    "https://ukcouncils.co.uk/councils/havering/",
+    "https://ukcouncils.co.uk/councils/herefordshire-county-of/",
+    "https://ukcouncils.co.uk/councils/hertsmere/",
+    "https://ukcouncils.co.uk/councils/high-peak/",
+    "https://ukcouncils.co.uk/councils/hillingdon/",
+    "https://ukcouncils.co.uk/councils/hinckley-and-bosworth/",
+    "https://ukcouncils.co.uk/councils/horsham/",
+    "https://ukcouncils.co.uk/councils/hounslow/",
+    "https://ukcouncils.co.uk/councils/huntingdonshire/",
+    "https://ukcouncils.co.uk/councils/hyndburn/",
+    "https://ukcouncils.co.uk/councils/ipswich/",
+    "https://ukcouncils.co.uk/councils/isle-of-wight/",
+    "https://ukcouncils.co.uk/councils/isles-of-scilly/",
+    "https://ukcouncils.co.uk/councils/islington/",
+    "https://ukcouncils.co.uk/councils/kensington-and-chelsea/",
+    "https://ukcouncils.co.uk/councils/king-s-lynn-and-west-norfolk/",
+    "https://ukcouncils.co.uk/councils/kingston-upon-hull-city-of/",
+    "https://ukcouncils.co.uk/councils/kingston-upon-thames/",
+    "https://ukcouncils.co.uk/councils/kirklees/",
+    "https://ukcouncils.co.uk/councils/knowsley/",
+    "https://ukcouncils.co.uk/councils/lambeth/",
+    "https://ukcouncils.co.uk/councils/lancaster/",
+    "https://ukcouncils.co.uk/councils/leeds/",
+    "https://ukcouncils.co.uk/councils/leicester/",
+    "https://ukcouncils.co.uk/councils/lewes/",
+    "https://ukcouncils.co.uk/councils/lewisham/",
+    "https://ukcouncils.co.uk/councils/lichfield/",
+    "https://ukcouncils.co.uk/councils/lincoln/",
+    "https://ukcouncils.co.uk/councils/liverpool/",
+    "https://ukcouncils.co.uk/councils/luton/",
+    "https://ukcouncils.co.uk/councils/maidstone/",
+    "https://ukcouncils.co.uk/councils/maldon/",
+    "https://ukcouncils.co.uk/councils/malvern-hills/",
+    "https://ukcouncils.co.uk/councils/manchester/",
+    "https://ukcouncils.co.uk/councils/mansfield/",
+    "https://ukcouncils.co.uk/councils/medway/",
+    "https://ukcouncils.co.uk/councils/melton/",
+    "https://ukcouncils.co.uk/councils/merton/",
+    "https://ukcouncils.co.uk/councils/mid-devon/",
+    "https://ukcouncils.co.uk/councils/mid-suffolk/",
+    "https://ukcouncils.co.uk/councils/mid-sussex/",
+    "https://ukcouncils.co.uk/councils/middlesbrough/",
+    "https://ukcouncils.co.uk/councils/milton-keynes/",
+    "https://ukcouncils.co.uk/councils/mole-valley/",
+    "https://ukcouncils.co.uk/councils/new-forest/",
+    "https://ukcouncils.co.uk/councils/newark-and-sherwood/",
+    "https://ukcouncils.co.uk/councils/newcastle-under-lyme/",
+    "https://ukcouncils.co.uk/councils/newcastle-upon-tyne/",
+    "https://ukcouncils.co.uk/councils/newham/",
+    "https://ukcouncils.co.uk/councils/north-devon/",
+    "https://ukcouncils.co.uk/councils/north-east-derbyshire/",
+    "https://ukcouncils.co.uk/councils/north-east-lincolnshire/",
+    "https://ukcouncils.co.uk/councils/north-hertfordshire/",
+    "https://ukcouncils.co.uk/councils/north-kesteven/",
+    "https://ukcouncils.co.uk/councils/north-lincolnshire/",
+    "https://ukcouncils.co.uk/councils/north-norfolk/",
+    "https://ukcouncils.co.uk/councils/north-northamptonshire/",
+    "https://ukcouncils.co.uk/councils/north-somerset/",
+    "https://ukcouncils.co.uk/councils/north-tyneside/",
+    "https://ukcouncils.co.uk/councils/north-warwickshire/",
+    "https://ukcouncils.co.uk/councils/north-west-leicestershire/",
+    "https://ukcouncils.co.uk/councils/north-yorkshire/",
+    "https://ukcouncils.co.uk/councils/northumberland/",
+    "https://ukcouncils.co.uk/councils/norwich/",
+    "https://ukcouncils.co.uk/councils/nottingham/",
+    "https://ukcouncils.co.uk/councils/nuneaton-and-bedworth/",
+    "https://ukcouncils.co.uk/councils/oadby-and-wigston/",
+    "https://ukcouncils.co.uk/councils/oldham/",
+    "https://ukcouncils.co.uk/councils/oxford/",
+    "https://ukcouncils.co.uk/councils/pendle/",
+    "https://ukcouncils.co.uk/councils/peterborough/",
+    "https://ukcouncils.co.uk/councils/plymouth/",
+    "https://ukcouncils.co.uk/councils/portsmouth/",
+    "https://ukcouncils.co.uk/councils/preston/",
+    "https://ukcouncils.co.uk/councils/reading/",
+    "https://ukcouncils.co.uk/councils/redbridge/",
+    "https://ukcouncils.co.uk/councils/redcar-and-cleveland/",
+    "https://ukcouncils.co.uk/councils/redditch/",
+    "https://ukcouncils.co.uk/councils/reigate-and-banstead/",
+    "https://ukcouncils.co.uk/councils/ribble-valley/",
+    "https://ukcouncils.co.uk/councils/richmond-upon-thames/",
+    "https://ukcouncils.co.uk/councils/rochdale/",
+    "https://ukcouncils.co.uk/councils/rochford/",
+    "https://ukcouncils.co.uk/councils/rossendale/",
+    "https://ukcouncils.co.uk/councils/rother/",
+    "https://ukcouncils.co.uk/councils/rotherham/",
+    "https://ukcouncils.co.uk/councils/rugby/",
+    "https://ukcouncils.co.uk/councils/runnymede/",
+    "https://ukcouncils.co.uk/councils/rushcliffe/",
+    "https://ukcouncils.co.uk/councils/rushmoor/",
+    "https://ukcouncils.co.uk/councils/rutland/",
+    "https://ukcouncils.co.uk/councils/salford/",
+    "https://ukcouncils.co.uk/councils/sandwell/",
+    "https://ukcouncils.co.uk/councils/sefton/",
+    "https://ukcouncils.co.uk/councils/sevenoaks/",
+    "https://ukcouncils.co.uk/councils/sheffield/",
+    "https://ukcouncils.co.uk/councils/shepway/",
+    "https://ukcouncils.co.uk/councils/shropshire/",
+    "https://ukcouncils.co.uk/councils/slough/",
+    "https://ukcouncils.co.uk/councils/solihull/",
+    "https://ukcouncils.co.uk/councils/somerset/",
+    "https://ukcouncils.co.uk/councils/south-cambridgeshire/",
+    "https://ukcouncils.co.uk/councils/south-derbyshire/",
+    "https://ukcouncils.co.uk/councils/south-gloucestershire/",
+    "https://ukcouncils.co.uk/councils/south-hams/",
+    "https://ukcouncils.co.uk/councils/south-holland/",
+    "https://ukcouncils.co.uk/councils/south-kesteven/",
+    "https://ukcouncils.co.uk/councils/south-norfolk/",
+    "https://ukcouncils.co.uk/councils/south-oxfordshire/",
+    "https://ukcouncils.co.uk/councils/south-ribble/",
+    "https://ukcouncils.co.uk/councils/south-staffordshire/",
+    "https://ukcouncils.co.uk/councils/south-tyneside/",
+    "https://ukcouncils.co.uk/councils/southampton/",
+    "https://ukcouncils.co.uk/councils/southend-on-sea/",
+    "https://ukcouncils.co.uk/councils/southwark/",
+    "https://ukcouncils.co.uk/councils/spelthorne/",
+    "https://ukcouncils.co.uk/councils/st-albans/",
+    "https://ukcouncils.co.uk/councils/st-helens/",
+    "https://ukcouncils.co.uk/councils/stafford/",
+    "https://ukcouncils.co.uk/councils/staffordshire-moorlands/",
+    "https://ukcouncils.co.uk/councils/stevenage/",
+    "https://ukcouncils.co.uk/councils/stockport/",
+    "https://ukcouncils.co.uk/councils/stockton-on-tees/",
+    "https://ukcouncils.co.uk/councils/stoke-on-trent/",
+    "https://ukcouncils.co.uk/councils/stratford-on-avon/",
+    "https://ukcouncils.co.uk/councils/stroud/",
+    "https://ukcouncils.co.uk/councils/sunderland/",
+    "https://ukcouncils.co.uk/councils/surrey-heath/",
+    "https://ukcouncils.co.uk/councils/sutton/",
+    "https://ukcouncils.co.uk/councils/swale/",
+    "https://ukcouncils.co.uk/councils/swindon/",
+    "https://ukcouncils.co.uk/councils/tameside/",
+    "https://ukcouncils.co.uk/councils/tamworth/",
+    "https://ukcouncils.co.uk/councils/tandridge/",
+    "https://ukcouncils.co.uk/councils/teignbridge/",
+    "https://ukcouncils.co.uk/councils/telford-and-wrekin/",
+    "https://ukcouncils.co.uk/councils/tendring/",
+    "https://ukcouncils.co.uk/councils/test-valley/",
+    "https://ukcouncils.co.uk/councils/tewkesbury/",
+    "https://ukcouncils.co.uk/councils/thanet/",
+    "https://ukcouncils.co.uk/councils/three-rivers/",
+    "https://ukcouncils.co.uk/councils/thurrock/",
+    "https://ukcouncils.co.uk/councils/tonbridge-and-malling/",
+    "https://ukcouncils.co.uk/councils/torbay/",
+    "https://ukcouncils.co.uk/councils/torridge/",
+    "https://ukcouncils.co.uk/councils/tower-hamlets/",
+    "https://ukcouncils.co.uk/councils/trafford/",
+    "https://ukcouncils.co.uk/councils/tunbridge-wells/",
+    "https://ukcouncils.co.uk/councils/uttlesford/",
+    "https://ukcouncils.co.uk/councils/vale-of-white-horse/",
+    "https://ukcouncils.co.uk/councils/wakefield/",
+    "https://ukcouncils.co.uk/councils/walsall/",
+    "https://ukcouncils.co.uk/councils/waltham-forest/",
+    "https://ukcouncils.co.uk/councils/wandsworth/",
+    "https://ukcouncils.co.uk/councils/warrington/",
+    "https://ukcouncils.co.uk/councils/warwick/",
+    "https://ukcouncils.co.uk/councils/watford/",
+    "https://ukcouncils.co.uk/councils/waverley/",
+    "https://ukcouncils.co.uk/councils/wealden/",
+    "https://ukcouncils.co.uk/councils/welwyn-hatfield/",
+    "https://ukcouncils.co.uk/councils/west-berkshire/",
+    "https://ukcouncils.co.uk/councils/west-devon/",
+    "https://ukcouncils.co.uk/councils/west-lancashire/",
+    "https://ukcouncils.co.uk/councils/west-lindsey/",
+    "https://ukcouncils.co.uk/councils/west-northamptonshire/",
+    "https://ukcouncils.co.uk/councils/west-oxfordshire/",
+    "https://ukcouncils.co.uk/councils/west-suffolk/",
+    "https://ukcouncils.co.uk/councils/westminster/",
+    "https://ukcouncils.co.uk/councils/westmorland-and-furness/",
+    "https://ukcouncils.co.uk/councils/wigan/",
+    "https://ukcouncils.co.uk/councils/wiltshire/",
+    "https://ukcouncils.co.uk/councils/winchester/",
+    "https://ukcouncils.co.uk/councils/windsor-and-maidenhead/",
+    "https://ukcouncils.co.uk/councils/wirral/",
+    "https://ukcouncils.co.uk/councils/woking/",
+    "https://ukcouncils.co.uk/councils/wokingham/",
+    "https://ukcouncils.co.uk/councils/wolverhampton/",
+    "https://ukcouncils.co.uk/councils/worcester/",
+    "https://ukcouncils.co.uk/councils/worthing/",
+    "https://ukcouncils.co.uk/councils/wychavon/",
+    "https://ukcouncils.co.uk/councils/wyre-forest/",
+    "https://ukcouncils.co.uk/councils/wyre/",
+    "https://ukcouncils.co.uk/councils/york/"
+  ]
+}

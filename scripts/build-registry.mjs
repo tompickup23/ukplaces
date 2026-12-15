@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { displayNameFor, searchNamesFor, shortNameFor } from "./place-names.mjs";
 import { countyFor } from "./county-reference.mjs";
+import { applyPlaceSnapshots, placeSites } from "./sister-snapshots.mjs";
 import { authorityIndex, readOfficialNameInputs, resolveOfficialName, validateOfficialNames } from "./official-names.mjs";
 
 const { reference: officialNameReference, predecessors } = readOfficialNameInputs();
@@ -256,6 +257,9 @@ for (const parentGss of [...new Set(Object.values(registry).map((place) => place
   };
 }
 validateOfficialNames({ places: registry, counties: countyCouncils, predecessors, reference: officialNameReference });
+// Every sister address must be in that site's dated snapshot (data/sister-snapshots);
+// this also adds the UK Councils, UK Council Tax and school holiday keys.
+applyPlaceSnapshots(registry, countyCouncils);
 fs.writeFileSync(path.join(registryDir, "county-councils.json"), `${JSON.stringify(countyCouncils, null, 2)}\n`);
 
 if (unresolvedParents.length) {
@@ -267,7 +271,7 @@ fs.writeFileSync(outputPath, `${JSON.stringify(registry, null, 2)}\n`);
 fs.writeFileSync(path.join(siteRoot, "public", "data", "registry", "places.json"), `${JSON.stringify(registry, null, 2)}\n`);
 
 const coverageCounts = Object.fromEntries(
-  ["ukelections", "ukdemographics", "aidoge", "asylumstats", "ukfoodhygiene"].map((source) => [
+  placeSites.map((source) => [
     source,
     Object.values(registry).filter((place) => place.coverage[source].hasPage).length,
   ]),

@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 import { displayNameFor, matchesQuery, normaliseSearchText, searchKey, searchNamesFor, shortNameCorrections, shortNameFor } from "./place-names.mjs";
 import "./test-counties.mjs";
 import "./test-official-names.mjs";
+import "./test-sister-snapshots.mjs";
 
 const siteRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const registryPath = path.join(siteRoot, "src", "data", "registry", "places.json");

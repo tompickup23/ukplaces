@@ -9,7 +9,11 @@ const file = "src/data/registry/constituencies.json";
 const git = (...args) => execFileSync("git", args, { encoding: "utf8", maxBuffer: 10 * 1024 * 1024 }).trim();
 const records = JSON.parse(fs.readFileSync(file, "utf8"));
 assert.deepEqual(records, JSON.parse(git("show", `HEAD:${file}`)), "commit registry changes before recording their dates");
-const hash = (record) => createHash("sha256").update(JSON.stringify(record)).digest("hex");
+// The ukelections key repeats result.url, checked against the UK Elections
+// snapshot. No page prints it, so it is left out of the hash and adding or
+// refreshing it does not move a page's date.
+const contentHash = ({ ukelections, ...shown }) => createHash("sha256").update(JSON.stringify(shown)).digest("hex");
+const hash = contentHash;
 const revisions = git("log", "--format=%H", "--", file).split("\n").reverse();
 const dates = {};
 for (const revision of revisions) {

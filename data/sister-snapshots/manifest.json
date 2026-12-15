@@ -1,0 +1,65 @@
+{
+  "maxAgeDays": 45,
+  "sites": {
+    "ukelections": {
+      "file": "ukelections-2026-12-02.json",
+      "accessedDate": "2026-12-02",
+      "urlCount": 872
+    },
+    "ukdemographics": {
+      "file": "ukdemographics-2026-12-02.json",
+      "accessedDate": "2026-12-02",
+      "urlCount": 950
+    },
+    "aidoge": {
+      "file": "aidoge-2026-12-02.json",
+      "accessedDate": "2026-12-02",
+      "urlCount": 256
+    },
+    "asylumstats": {
+      "file": "asylumstats-2026-12-02.json",
+      "accessedDate": "2026-12-02",
+      "urlCount": 362
+    },
+    "ukfoodhygiene": {
+      "file": "ukfoodhygiene-2026-12-02.json",
+      "accessedDate": "2026-12-02",
+      "urlCount": 363
+    },
+    "ukschoolholidaydates": {
+      "file": "ukschoolholidaydates-2026-12-02.json",
+      "accessedDate": "2026-12-02",
+      "urlCount": 208
+    },
+    "ukcouncils": {
+      "file": "ukcouncils-2026-12-02.json",
+      "accessedDate": "2026-12-02",
+      "urlCount": 296
+    },
+    "ukcounciltax": {
+      "file": "ukcounciltax-2026-12-02.json",
+      "accessedDate": "2026-12-02",
+      "urlCount": 350
+    }
+  },
+  "coverage": {
+    "places": {
+      "ukelections": 143,
+      "ukdemographics": 318,
+      "aidoge": 234,
+      "asylumstats": 361,
+      "ukfoodhygiene": 361,
+      "ukcouncils": 296,
+      "ukcounciltax": 350,
+      "ukschoolholidaydates": 186
+    },
+    "countyCouncils": {
+      "aidoge": 20,
+      "ukschoolholidaydates": 21
+    },
+    "constituencies": {
+      "ukelections": 650,
+      "ukdemographics": 631
+    }
+  }
+}
