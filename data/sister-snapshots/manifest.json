@@ -2,43 +2,43 @@
   "maxAgeDays": 45,
   "sites": {
     "ukelections": {
-      "file": "ukelections-2026-12-02.json",
-      "accessedDate": "2026-12-02",
-      "urlCount": 872
+      "file": "ukelections-2027-01-02.json",
+      "accessedDate": "2027-01-02",
+      "urlCount": 999
     },
     "ukdemographics": {
-      "file": "ukdemographics-2026-12-02.json",
-      "accessedDate": "2026-12-02",
-      "urlCount": 950
+      "file": "ukdemographics-2027-01-02.json",
+      "accessedDate": "2027-01-02",
+      "urlCount": 1016
     },
     "aidoge": {
-      "file": "aidoge-2026-12-02.json",
-      "accessedDate": "2026-12-02",
+      "file": "aidoge-2027-01-02.json",
+      "accessedDate": "2027-01-02",
       "urlCount": 256
     },
     "asylumstats": {
-      "file": "asylumstats-2026-12-02.json",
-      "accessedDate": "2026-12-02",
+      "file": "asylumstats-2027-01-02.json",
+      "accessedDate": "2027-01-02",
       "urlCount": 362
     },
     "ukfoodhygiene": {
-      "file": "ukfoodhygiene-2026-12-02.json",
-      "accessedDate": "2026-12-02",
+      "file": "ukfoodhygiene-2027-01-02.json",
+      "accessedDate": "2027-01-02",
       "urlCount": 363
     },
     "ukschoolholidaydates": {
-      "file": "ukschoolholidaydates-2026-12-02.json",
-      "accessedDate": "2026-12-02",
+      "file": "ukschoolholidaydates-2027-01-02.json",
+      "accessedDate": "2027-01-02",
       "urlCount": 208
     },
     "ukcouncils": {
-      "file": "ukcouncils-2026-12-02.json",
-      "accessedDate": "2026-12-02",
+      "file": "ukcouncils-2027-01-02.json",
+      "accessedDate": "2027-01-02",
       "urlCount": 296
     },
     "ukcounciltax": {
-      "file": "ukcounciltax-2026-12-02.json",
-      "accessedDate": "2026-12-02",
+      "file": "ukcounciltax-2027-01-02.json",
+      "accessedDate": "2027-01-02",
       "urlCount": 350
     }
   },
@@ -64,9 +64,9 @@
   },
   "evidence": {
     "ukelectionsWards": {
-      "file": "ukelections-wards-2026-12-03.json",
-      "read": "2026-12-03",
-      "commit": "bce932c0e89db7f5a67a478be0e7ce5015da4bc6"
+      "file": "ukelections-wards-2027-01-02.json",
+      "read": "2027-01-02",
+      "commit": "a5b029d40ddf32f697645805de7e1177d7bac964"
     }
   }
 }

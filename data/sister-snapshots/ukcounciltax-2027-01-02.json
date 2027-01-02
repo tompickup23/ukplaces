@@ -3,13 +3,13 @@
   "kind": "index",
   "start": "https://ukcounciltax.co.uk/council-index.json",
   "keep": ".",
-  "accessedDate": "2026-12-02",
+  "accessedDate": "2027-01-02",
   "reads": [
     {
       "url": "https://ukcounciltax.co.uk/council-index.json",
       "finalUrl": "https://ukcounciltax.co.uk/council-index.json",
       "status": 200,
-      "accessed": "2026-12-02T22:22:40.927Z",
+      "accessed": "2027-01-02T02:49:40.417Z",
       "bytes": 92970,
       "sha256": "c36e243073f44643a195a6809a70b1d98ecc700192c9d6b588bf30996e225ea6"
     }

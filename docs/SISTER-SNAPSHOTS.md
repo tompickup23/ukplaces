@@ -44,8 +44,8 @@ remove an address: the slug still comes from each site's own mapping in
 ## UK Elections council pages
 
 UK Elections matched its council slugs to codes by name, and marks each match
-`exact`, `fuzzy` or `unmatched`. Its fuzzy row gives `/seats/surrey/`, the
-county page, the code of Surrey Heath. `scripts/uke-identity.mjs` (the rule UK
+`exact`, `fuzzy` or `unmatched`. Until December 2026 its fuzzy row gave
+`/seats/surrey/`, the county page, the code of Surrey Heath. `scripts/uke-identity.mjs` (the rule UK
 Councils also uses) keeps a page for a place only when:
 
 1. UK Elections' record names the place's GSS code, or for Barnsley and

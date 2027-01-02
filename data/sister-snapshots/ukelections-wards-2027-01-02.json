@@ -1,16 +1,16 @@
 {
   "site": "ukelections",
   "kind": "ward-evidence",
-  "read": "2026-12-03",
-  "sitemapSnapshot": "ukelections-2026-12-02.json",
+  "read": "2027-01-02",
+  "sitemapSnapshot": "ukelections-2027-01-02.json",
   "source": {
     "repository": "tompickup23/ukelections",
     "ref": "origin/main",
-    "commit": "bce932c0e89db7f5a67a478be0e7ce5015da4bc6",
+    "commit": "a5b029d40ddf32f697645805de7e1177d7bac964",
     "files": [
       {
         "path": "data/identity/council-slug-to-lad24.json",
-        "sha256": "9e223e19337a09321b5ee6ac9d5ef0646a11b4ebc4476dfa3078ec2441587735"
+        "sha256": "453f59e66599e6f945c9f00118c9c638adb93272914f5cd7e9e28ae9706cb9fe"
       },
       {
         "path": "data/identity/wards-may-2026.json",
@@ -18,7 +18,7 @@
       },
       {
         "path": "data/identity/wards-2027.json",
-        "sha256": "d1fd913b0fc3dd7b7fd75c5dbf51d57fdeef9ec0594a9a245359af105f905e0b"
+        "sha256": "c90e3140d43a307615c1b2f1eda542c2d69a8ae21a4f926b383c0ec3de3ebafe"
       },
       {
         "path": "data/geography/wd26-bgc.geojson",
@@ -3646,7 +3646,6 @@
           "E05013203",
           "E05013204",
           "E05013205",
-          "E05013207",
           "E05013208",
           "E05013209",
           "E05013210",
@@ -3658,7 +3657,7 @@
       "unplacedWardCodes": [],
       "verdict": "kept",
       "gss": "E07000122",
-      "reason": "UK Elections record (exact, same GSS code); 12 ward codes, all in E07000122"
+      "reason": "UK Elections record (exact, same GSS code); 11 ward codes, all in E07000122"
     },
     "peterborough": {
       "url": "https://ukelections.co.uk/seats/peterborough/",
@@ -3668,7 +3667,6 @@
       "matchType": "exact",
       "wardCodes": {
         "E06000031": [
-          "E05010805",
           "E05010806",
           "E05010807",
           "E05010808",
@@ -3688,14 +3686,13 @@
           "E05010822",
           "E05010823",
           "E05010824",
-          "E05010825",
-          "E05010826"
+          "E05010825"
         ]
       },
       "unplacedWardCodes": [],
       "verdict": "kept",
       "gss": "E06000031",
-      "reason": "UK Elections record (exact, same GSS code); 22 ward codes, all in E06000031"
+      "reason": "UK Elections record (exact, same GSS code); 20 ward codes, all in E06000031"
     },
     "plymouth": {
       "url": "https://ukelections.co.uk/seats/plymouth/",
@@ -4058,7 +4055,6 @@
         "E07000220": [
           "E05008974",
           "E05008975",
-          "E05008976",
           "E05008977",
           "E05008979",
           "E05008980",
@@ -4077,7 +4073,7 @@
       "unplacedWardCodes": [],
       "verdict": "kept",
       "gss": "E07000220",
-      "reason": "UK Elections record (exact, same GSS code); 16 ward codes, all in E07000220"
+      "reason": "UK Elections record (exact, same GSS code); 15 ward codes, all in E07000220"
     },
     "rushmoor": {
       "url": "https://ukelections.co.uk/seats/rushmoor/",
@@ -4907,16 +4903,16 @@
     "surrey": {
       "url": "https://ukelections.co.uk/seats/surrey/",
       "inSitemap": true,
-      "code": "E07000214",
-      "name": "Surrey Heath",
-      "matchType": "fuzzy",
+      "code": null,
+      "name": null,
+      "matchType": "unmatched",
       "wardCodes": {},
       "unplacedWardCodes": [
         "SRY:warlingham"
       ],
       "verdict": "refused",
       "gss": null,
-      "reason": "UK Elections matched this page by name only (fuzzy) and no ward code confirms it"
+      "reason": "UK Elections records no GSS code for this page"
     },
     "sutton": {
       "url": "https://ukelections.co.uk/seats/sutton/",
@@ -5521,8 +5517,6 @@
           "E05006639",
           "E05006640",
           "E05006642",
-          "E05006643",
-          "E05006644",
           "E05006645",
           "E05006646",
           "E05006647",
@@ -5535,7 +5529,6 @@
           "E05009363",
           "E05009364",
           "E05009365",
-          "E05010781",
           "E05010782",
           "E05010783"
         ]
@@ -5543,7 +5536,7 @@
       "unplacedWardCodes": [],
       "verdict": "kept",
       "gss": "E07000181",
-      "reason": "UK Elections record (exact, same GSS code); 27 ward codes, all in E07000181"
+      "reason": "UK Elections record (exact, same GSS code); 24 ward codes, all in E07000181"
     },
     "west-suffolk": {
       "url": "https://ukelections.co.uk/seats/west-suffolk/",

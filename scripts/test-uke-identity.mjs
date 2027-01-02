@@ -116,9 +116,10 @@ for (const [gss, slug, count] of [["E06000010", "kingston-upon-hull", 21], ["E07
 
 // Surrey Heath: UK Elections has no page for the district; /seats/surrey/ is the county.
 assert.deepEqual(places.E07000214.coverage.ukelections, { hasPage: false, slug: null, url: null }, "Surrey Heath has no UK Elections link");
-assert.equal(evidence.pages.surrey.code, "E07000214");
+assert.equal(evidence.pages.surrey.code, null, "UK Elections records no district code for the county page");
+assert.equal(evidence.pages.surrey.matchType, "unmatched");
 assert.equal(evidence.pages.surrey.verdict, "refused");
-assert.equal(evidence.pages.surrey.reason, "UK Elections matched this page by name only (fuzzy) and no ward code confirms it");
+assert.equal(evidence.pages.surrey.reason, "UK Elections records no GSS code for this page");
 assert.equal(evidence.pages["surrey-heath"], undefined);
 
 // Swindon and Thurrock list wards only under placeholder codes, so no ward code

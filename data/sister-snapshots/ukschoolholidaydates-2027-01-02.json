@@ -3,13 +3,13 @@
   "kind": "sitemap",
   "start": "https://ukschoolholidaydates.co.uk/sitemap-index.xml",
   "keep": "^\\/(?:england|scotland|wales|northern-ireland)\\/[^/]+\\/$",
-  "accessedDate": "2026-12-02",
+  "accessedDate": "2027-01-02",
   "reads": [
     {
       "url": "https://ukschoolholidaydates.co.uk/sitemap-index.xml",
       "finalUrl": "https://ukschoolholidaydates.co.uk/sitemap-index.xml",
       "status": 200,
-      "accessed": "2026-12-02T22:22:40.290Z",
+      "accessed": "2027-01-02T02:49:39.544Z",
       "bytes": 353,
       "sha256": "d6fda9c1c7eaa6f4fc1d8945915ea8910dc189ac25fad67a7154028650b4b94f"
     },
@@ -17,25 +17,25 @@
       "url": "https://ukschoolholidaydates.co.uk/sitemap-0.xml",
       "finalUrl": "https://ukschoolholidaydates.co.uk/sitemap-0.xml",
       "status": 200,
-      "accessed": "2026-12-02T22:22:40.389Z",
+      "accessed": "2027-01-02T02:49:39.683Z",
       "bytes": 1201521,
-      "sha256": "8fcbcebf224430a31ab45b88bc00a649e40dc9e5c92f69bd7d573660bd02e2d6"
+      "sha256": "5eccaf4153cd072192f37e458136c21f8c7d01014c18fb57f8255c19909ed379"
     },
     {
       "url": "https://ukschoolholidaydates.co.uk/sitemap-1.xml",
       "finalUrl": "https://ukschoolholidaydates.co.uk/sitemap-1.xml",
       "status": 200,
-      "accessed": "2026-12-02T22:22:40.493Z",
+      "accessed": "2027-01-02T02:49:39.990Z",
       "bytes": 1176160,
-      "sha256": "4aac56577002f1971cab497cf9d4709f1857fd7dedf6f6d82ba1260048916d97"
+      "sha256": "4e339c101dfde9e3a463dd60819937d64cea56d8a119920447d06d6de2cb94e2"
     },
     {
       "url": "https://ukschoolholidaydates.co.uk/sitemap-2.xml",
       "finalUrl": "https://ukschoolholidaydates.co.uk/sitemap-2.xml",
       "status": 200,
-      "accessed": "2026-12-02T22:22:40.593Z",
+      "accessed": "2027-01-02T02:49:40.081Z",
       "bytes": 224850,
-      "sha256": "8ab2f6049091b6873b68864557a47ea0f0aecf9a9e476c513652f8c801916070"
+      "sha256": "5cac816976d2a1b988e3469a4c1bdd8ec6971869b3467540ea0add45b024892a"
     }
   ],
   "allUrlCount": 19684,
