@@ -3,26 +3,26 @@
   "kind": "sitemap",
   "start": "https://ukfoodhygiene.co.uk/sitemap-index.xml",
   "keep": "^\\/councils\\/[^/]+\\/$",
-  "accessedDate": "2026-12-02",
+  "accessedDate": "2027-01-02",
   "reads": [
     {
       "url": "https://ukfoodhygiene.co.uk/sitemap-index.xml",
       "finalUrl": "https://ukfoodhygiene.co.uk/sitemap-index.xml",
       "status": 200,
-      "accessed": "2026-12-02T22:22:24.336Z",
+      "accessed": "2027-01-02T02:49:39.228Z",
       "bytes": 233,
-      "sha256": "a65ed03edf69c98901cc9272ef147a6cdcf36ac00b3430498bb9ab18fff1967a"
+      "sha256": "ea1003e6cd9f2cf4040407c1058d9b306c18255d8998a95da7c33ab1e02fe738"
     },
     {
       "url": "https://ukfoodhygiene.co.uk/sitemap-0.xml",
       "finalUrl": "https://ukfoodhygiene.co.uk/sitemap-0.xml",
       "status": 200,
-      "accessed": "2026-12-02T22:22:24.420Z",
-      "bytes": 299880,
-      "sha256": "5c79bab06fd5e1795be5d8f3647ef24a755b2e67acb497e24b940db9e299c1f8"
+      "accessed": "2027-01-02T02:49:39.371Z",
+      "bytes": 300148,
+      "sha256": "e62a691d4f5d1fc826b3f59c3ffcfcdd13b1ae8c5fd186627294a92f00f0653a"
     }
   ],
-  "allUrlCount": 2513,
+  "allUrlCount": 2515,
   "urlCount": 363,
   "urls": [
     "https://ukfoodhygiene.co.uk/councils/aberdeen-city/",

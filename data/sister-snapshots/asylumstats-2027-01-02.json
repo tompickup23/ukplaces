@@ -3,18 +3,18 @@
   "kind": "sitemap",
   "start": "https://asylumstats.co.uk/sitemap.xml",
   "keep": "^\\/places\\/[^/]+\\/$",
-  "accessedDate": "2026-12-02",
+  "accessedDate": "2027-01-02",
   "reads": [
     {
       "url": "https://asylumstats.co.uk/sitemap.xml",
       "finalUrl": "https://asylumstats.co.uk/sitemap.xml",
       "status": 200,
-      "accessed": "2026-12-02T22:22:24.202Z",
-      "bytes": 62681,
-      "sha256": "321d0f6dd1710a875f9766a24e09779360816e612f36cf1b2410183aa826716d"
+      "accessed": "2027-01-02T02:49:39.086Z",
+      "bytes": 140420,
+      "sha256": "cba1f60dfc8c71aced58f34a43f326d3db38857b221a50769410aac9a7e62574"
     }
   ],
-  "allUrlCount": 483,
+  "allUrlCount": 961,
   "urlCount": 362,
   "urls": [
     "https://asylumstats.co.uk/places/aberdeen-city/",

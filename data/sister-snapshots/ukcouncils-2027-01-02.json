@@ -3,13 +3,13 @@
   "kind": "index",
   "start": "https://ukcouncils.co.uk/council-index.json",
   "keep": "^\\/councils\\/[^/]+\\/$",
-  "accessedDate": "2026-12-02",
+  "accessedDate": "2027-01-02",
   "reads": [
     {
       "url": "https://ukcouncils.co.uk/council-index.json",
       "finalUrl": "https://ukcouncils.co.uk/council-index.json",
       "status": 200,
-      "accessed": "2026-12-02T22:22:40.719Z",
+      "accessed": "2027-01-02T02:49:40.227Z",
       "bytes": 77906,
       "sha256": "f25eb7dc58ebd4e0c39ededfb987bbb8d53580a5b2f91c45fa9ae75008165407"
     }

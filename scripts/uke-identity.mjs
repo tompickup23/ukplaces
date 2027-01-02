@@ -3,9 +3,9 @@
  *
  * UK Elections' slug to LAD24 map (data/identity/council-slug-to-lad24.json in
  * the ukelections repository) was made by matching area names, and records
- * how: "exact", "fuzzy" or "unmatched". Its fuzzy row for "surrey" names
- * Surrey Heath, E07000214, but /seats/surrey/ is the Surrey County Council
- * page. A name is not a code, so this module also uses the codes UK Elections
+ * how: "exact", "fuzzy" or "unmatched". Until December 2026 its fuzzy row for
+ * "surrey" named Surrey Heath, E07000214, but /seats/surrey/ is the Surrey
+ * County Council page. A name is not a code, so this module also uses the codes UK Elections
  * itself publishes for each page: the ONS ward code of every ward it lists,
  * each placed in its local authority by LAD26CD in the ONS Wards (May 2026)
  * boundaries that UK Elections commits (data/geography/wd26-bgc.geojson).
