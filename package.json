@@ -45,5 +45,10 @@
     "@types/node": "^26.6.6",
     "parse5": "^8.0.1",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0"
+    }
   }
 }
